@@ -248,7 +248,7 @@ def scatter(w, h, ka, kb, lo, hi, step, fmt, r, every=1):
 
 
 def mast(issue):
-    return f'<div class="mast"><span class="logo">RESTARTS<i>.</i></span><span>{issue} · Kumarran Mahesh</span></div>'
+    return f'<div class="mast"><span class="logo">RESTARTS<i>.</i></span><span>{issue}</span></div>'
 
 
 def foot(i, n):
@@ -267,7 +267,7 @@ def ending(issue, n, tips, link_line):
     t = "".join(f"<div><b>{a}</b><span>{b}</span></div>" for a, b in tips)
     return (
         f'<section class="s">{mast(issue)}<h2>If I were the coach</h2><div class="tips">{t}</div>'
-        f'<div class="cta"><h3>Want this for <span>your</span> team?</h3><p>{link_line}<br>kumarranatwork@gmail.com · linkedin.com/in/kumarranmahesh</p></div></section>'
+        f'<div class="cta"><h3>Want this for <span>your</span> team?</h3><p>{link_line}</p></div></section>'
     )
 
 
@@ -388,7 +388,7 @@ def gk_slides():
                 ("Playing short is safer than it feels.", f"{sa:.1f} v {la:.1f} shots conceded per 100."),
                 ("Keep one long kick for the press.", "That's where short gains least."),
             ],
-            f"All 62 teams' numbers: {SITE}",
+            "All 62 teams' numbers: link in the comments.",
         ),
     ]
 
@@ -513,7 +513,7 @@ def corner_slides():
                 ),
                 ("Track deliveries, not goals.", "Goals come too slowly to judge a season by."),
             ],
-            f"Every team's corner numbers: {SITE}",
+            "Every team's corner numbers: link in the comments.",
         ),
     ]
 
@@ -526,7 +526,7 @@ def x_card(issue, title, stickers, graphic):
     return (
         f'<section style="width:1600px;height:900px;padding:48px 64px 40px">{mast(issue)}'
         f'<div style="display:grid;grid-template-columns:600px 1fr;gap:48px;align-items:center;flex:1">'
-        f'<div><h1 style="font-size:112px;margin:0 0 30px">{title}</h1><div class="stk" style="gap:20px">{st}</div><p class="sb" style="margin-top:34px;font-size:22px;color:{MUTE}"><img src="{LOGO}" width="38" height="44" alt="">StatsBomb free data · {SITE}</p></div><div>{graphic}</div></div></section>'
+        f'<div><h1 style="font-size:112px;margin:0 0 30px">{title}</h1><div class="stk" style="gap:20px">{st}</div><p class="sb" style="margin-top:34px;font-size:22px;color:{MUTE}"><img src="{LOGO}" width="38" height="44" alt="">StatsBomb free data</p></div><div>{graphic}</div></div></section>'
     )
 
 
@@ -547,7 +547,7 @@ def one_pager(issue, title, deck, graphic, stickers, tips, method):
         f'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">{t}</div>'
         f'<p style="font-size:11px;line-height:1.45;color:{MUTE};margin-top:18px">{method}</p>'
         f'<div style="margin-top:auto;border-top:2px solid {INK};padding-top:10px;display:flex;justify-content:space-between;font-size:12px">'
-        f'<span class="sb" style="gap:8px"><img src="{LOGO}" width="22" height="25" alt="">kumarranatwork@gmail.com · linkedin.com/in/kumarranmahesh</span><b>{SITE}</b></div></section>'
+        f'<span class="sb" style="gap:8px"><img src="{LOGO}" width="22" height="25" alt="">Kumarran Mahesh · StatsBomb free data</span><b>{SITE}</b></div></section>'
     )
 
 

@@ -55,4 +55,4 @@ Social images (optional): `playwright install chromium`, then `python scripts\so
 
 Data: [StatsBomb Open Data](https://github.com/statsbomb/open-data). Fonts: see `assets/fonts/LICENSES.md`.
 
-Kumarran Mahesh · kumarranatwork@gmail.com · [LinkedIn](https://linkedin.com/in/kumarranmahesh) · [X](https://x.com/kumarranmahesh)
+Kumarran Mahesh
