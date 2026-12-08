@@ -2,7 +2,7 @@
 
 Notes on goal kicks and corners in women's football. 771 matches from the 2023/24 WSL, Liga F, Frauen-Bundesliga and Serie A, plus the 2023 NWSL, using StatsBomb's free event data.
 
-**Read them:** https://kumarranmahesh.github.io/womens-football-restarts/
+**Read them:** https://kumarran.dev/womens-football-restarts/
 
 **No. 1, goal kicks: Play it short.** 53% of long goal kicks were lost before a teammate touched the ball. Going short got 51 of 62 teams into the final third more often, and they didn't concede more shots for it.
 

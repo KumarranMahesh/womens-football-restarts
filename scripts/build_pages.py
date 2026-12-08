@@ -28,6 +28,10 @@ def fonts_css():
     return "\n".join(out)
 
 
+def sb_logo():
+    return "data:image/svg+xml;base64," + base64.b64encode((ROOT / "assets/statsbomb-logo.svg").read_bytes()).decode()
+
+
 def fill(template, values):
     html = (ROOT / "templates" / template).read_text()
     missing = set(re.findall(r"{{(\w+)}}", html)) - set(values)
@@ -121,7 +125,7 @@ def corner_values(c):
 if __name__ == "__main__":
     g = json.loads((ROOT / "out/goalkicks.json").read_text())
     c = json.loads((ROOT / "out/corners.json").read_text())
-    shared = {"fonts_css": fonts_css(), "base_css": (ROOT / "templates/base.css").read_text()}
+    shared = {"fonts_css": fonts_css(), "base_css": (ROOT / "templates/base.css").read_text(), "sb_logo": sb_logo()}
     gv, cv = goalkick_values(g), corner_values(c)
     out = ROOT / "docs"
     out.mkdir(exist_ok=True)

@@ -12,15 +12,16 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 sys.path.insert(0, str(Path(__file__).parent))
-from build_pages import ROOT, fonts_css
+from build_pages import ROOT, fonts_css, sb_logo
 
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "social")
-SITE = sys.argv[2] if len(sys.argv) > 2 else "kumarranmahesh.github.io/womens-football-restarts"
+SITE = sys.argv[2] if len(sys.argv) > 2 else "kumarran.dev/womens-football-restarts"
 G = json.loads((ROOT / "out/goalkicks.json").read_text())
 C = json.loads((ROOT / "out/corners.json").read_text())
 Z = {z["zone"]: z for z in C["zones"]}
 
 PAPER, INK, MUTE, BLUE, PINK, YELLOW = "#f4f2ec", "#1b1b1f", "#5b5a61", "#0b6fb8", "#ff4fa3", "#ffe14a"
+LOGO = sb_logo()
 pct = lambda v: f"{round(v * 100)}%"
 one = lambda v: f"{v * 100:.1f}"
 gain = lambda a, b: f"+{(round(a * 1000) - round(b * 1000)) / 10:.1f}"
@@ -40,6 +41,7 @@ h2{{font:900 92px/.92 Anybody;font-stretch:72%;text-transform:uppercase;margin:5
 .deck{{font-size:38px;line-height:1.35;max-width:24em}}
 .body{{font-size:34px;line-height:1.4;color:{INK};max-width:26em}}
 .fig{{flex:1;display:flex;flex-direction:column;justify-content:center;padding:24px 0}}
+.sb{{display:flex;align-items:center;gap:14px}}
 .foot{{height:96px;border-top:2px solid {INK};display:flex;align-items:center;justify-content:space-between;font-size:24px;color:{MUTE}}}
 .marker{{font-family:"Permanent Marker";color:{BLUE}}}
 .stk{{display:flex;flex-wrap:wrap;gap:26px}}
@@ -250,7 +252,7 @@ def mast(issue):
 
 
 def foot(i, n):
-    return f'<div class="foot"><span>StatsBomb free data · 771 matches · 2023/24</span><span>{i}/{n}</span></div>'
+    return f'<div class="foot"><span class="sb"><img src="{LOGO}" width="44" height="51" alt="">StatsBomb free data · 771 matches · 2023/24</span><span>{i}/{n}</span></div>'
 
 
 def slide(issue, i, n, title, body, fig):
@@ -524,7 +526,7 @@ def x_card(issue, title, stickers, graphic):
     return (
         f'<section style="width:1600px;height:900px;padding:48px 64px 40px">{mast(issue)}'
         f'<div style="display:grid;grid-template-columns:600px 1fr;gap:48px;align-items:center;flex:1">'
-        f'<div><h1 style="font-size:112px;margin:0 0 30px">{title}</h1><div class="stk" style="gap:20px">{st}</div></div><div>{graphic}</div></div></section>'
+        f'<div><h1 style="font-size:112px;margin:0 0 30px">{title}</h1><div class="stk" style="gap:20px">{st}</div><p class="sb" style="margin-top:34px;font-size:22px;color:{MUTE}"><img src="{LOGO}" width="38" height="44" alt="">StatsBomb free data · {SITE}</p></div><div>{graphic}</div></div></section>'
     )
 
 
@@ -545,7 +547,7 @@ def one_pager(issue, title, deck, graphic, stickers, tips, method):
         f'<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">{t}</div>'
         f'<p style="font-size:11px;line-height:1.45;color:{MUTE};margin-top:18px">{method}</p>'
         f'<div style="margin-top:auto;border-top:2px solid {INK};padding-top:10px;display:flex;justify-content:space-between;font-size:12px">'
-        f"<span>kumarranatwork@gmail.com · linkedin.com/in/kumarranmahesh · x.com/kumarranmahesh</span><b>{SITE}</b></div></section>"
+        f'<span class="sb" style="gap:8px"><img src="{LOGO}" width="22" height="25" alt="">kumarranatwork@gmail.com · linkedin.com/in/kumarranmahesh</span><b>{SITE}</b></div></section>'
     )
 
 

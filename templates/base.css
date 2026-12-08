@@ -25,6 +25,7 @@ mark{background:linear-gradient(176deg,transparent 52%,var(--yellow) 52%,var(--y
 .hero h1{font-weight:900;font-stretch:118%;font-size:clamp(58px,11.5vw,150px);letter-spacing:-.035em;color:var(--blue);text-shadow:.045em .03em 0 var(--pink);margin:clamp(26px,5vw,56px) 0 18px}
 .deck{font-size:clamp(19px,2vw,23px);line-height:1.45;max-width:46ch}
 .by{font-size:15px;color:var(--mute);margin-top:8px}
+.sb{display:flex;align-items:center;gap:10px}.sb img{flex:none;display:block}
 
 .stickers{display:flex;flex-wrap:wrap;gap:16px 22px;margin-top:-34px;position:relative;z-index:2;padding-inline:8px}
 .sticker{background:var(--yellow);border-radius:16px;padding:12px 18px 14px;max-width:270px;box-shadow:0 2px 0 rgba(0,0,0,.08),0 10px 24px -12px rgba(0,0,0,.35);transform:rotate(-2.5deg)}
