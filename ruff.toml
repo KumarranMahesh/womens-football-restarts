@@ -1,0 +1,8 @@
+line-length = 120
+
+[lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E731"]
+
+[lint.per-file-ignores]
+"scripts/social.py" = ["E501"]

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restarts · Kumarran Mahesh</title>
+<meta name="description" content="Data notes on goal kicks and corners in women's football, by Kumarran Mahesh.">
+<style>
+{{fonts_css}}
+{{base_css}}
+.intro{font-size:clamp(19px,2vw,23px);max-width:44ch;margin:12px 0 40px}
+.issues{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px;padding-bottom:64px}
+.issue{position:relative;display:block;text-decoration:none;padding:28px 26px 30px;border:2px solid var(--ink);border-radius:20px;background:#fff;overflow:hidden;min-height:330px}
+.issue:hover{transform:rotate(-.6deg)}
+.issue .no{font:400 18px "Permanent Marker",cursive;color:var(--pink)}
+.issue h2{font-stretch:105%;text-transform:none;color:var(--blue);text-shadow:.04em .03em 0 var(--pink);font-size:clamp(44px,6vw,72px);margin:8px 0 14px;letter-spacing:-.03em}
+.issue p{font-size:18px;max-width:34ch}
+.issue>*:not(.big){position:relative;z-index:1}
+.issue .big{position:absolute;z-index:0;right:-10px;bottom:-26px;font:900 clamp(110px,14vw,170px)/1 Anybody,sans-serif;font-stretch:60%;color:transparent;background:var(--dot);-webkit-background-clip:text;background-clip:text;opacity:.45}
+.issue .go{display:inline-block;margin-top:10px;font-weight:700;border-bottom:3px solid var(--pink)}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="mast">
+    <a class="logo" href="index.html">RESTARTS<i>.</i></a>
+    <nav><a href="goal-kicks.html">Goal kicks</a><a href="corners.html">Corners</a><span class="mute">by Kumarran Mahesh</span></nav>
+  </div>
+  <div class="hero"><h1>Restarts.</h1></div>
+  <p class="intro">Short notes on the parts of a match a coach can actually plan: goal kicks and corners. Five women's leagues, {{matches}} matches, 2023/24.</p>
+</header>
+<main class="wrap issues">
+  <a class="issue" href="goal-kicks.html">
+    <span class="no">no. 1, goal kicks</span>
+    <h2>Play it short.</h2>
+    <p>{{long_lost}}% of long goal kicks were lost. {{wt_better}} of {{wt_teams}} teams got further going short, and conceded no more for it.</p>
+    <span class="go">Read it</span>
+    <span class="big" aria-hidden="true">{{long_lost}}%</span>
+  </a>
+  <a class="issue" href="corners.html">
+    <span class="no">no. 2, corners</span>
+    <h2>Aim for the spot.</h2>
+    <p>Corners first touched around the penalty spot were worth two-thirds more than near-post ones. And one season of corner goals is mostly luck.</p>
+    <span class="go">Read it</span>
+    <span class="big" aria-hidden="true">{{spot_xg}}</span>
+  </a>
+</main>
+<footer class="foot">
+  <div class="wrap cols">
+    <div>
+      <h2>Want this for <span>your</span> team?</h2>
+      <p>I'm Kumarran. I'll run the same review on your own matches.</p>
+    </div>
+    <div class="contact">
+      <span>kumarranatwork@gmail.com</span>
+      <a href="https://linkedin.com/in/kumarranmahesh">linkedin.com/in/kumarranmahesh</a>
+      <a href="https://x.com/kumarranmahesh">x.com/kumarranmahesh</a>
+      <a href="https://github.com/KumarranMahesh/womens-football-restarts">Code on GitHub</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,63 @@
+league,team,tier,corners,per_match,against,against_per_match,short,crowded,goals,goals_against
+Frauen-Bundesliga,Bayern München W,top,113,5.1364,64,2.9091,0.0619,0.4956,7,0
+Frauen-Bundesliga,Duisburg WFC,bottom,55,2.5,138,6.2727,0.0,0.3818,2,11
+Frauen-Bundesliga,Eintracht Frankfurt W,top,128,5.8182,74,3.3636,0.1641,0.4844,7,2
+Frauen-Bundesliga,Hoffenheim W,middle,119,5.4091,90,4.0909,0.1176,0.437,6,6
+Frauen-Bundesliga,Köln,bottom,109,4.9545,119,5.4091,0.0367,0.4128,3,6
+Frauen-Bundesliga,Nürnberg W,bottom,45,2.0455,166,7.5455,0.1333,0.6,0,6
+Frauen-Bundesliga,RB Leipzig W,middle,82,3.7273,123,5.5909,0.0366,0.6098,4,5
+Frauen-Bundesliga,SC Freiburg,bottom,90,4.0909,114,5.1818,0.0667,0.4778,3,6
+Frauen-Bundesliga,SGS Essen 19/68,top,133,6.0455,88,4.0,0.0301,0.4662,8,4
+Frauen-Bundesliga,SV Werder Bremen,middle,127,5.7727,104,4.7273,0.0315,0.5512,5,7
+Frauen-Bundesliga,TSV Bayer 04 Leverkusen,middle,98,4.4545,102,4.6364,0.0612,0.6122,5,6
+Frauen-Bundesliga,VfL Wolfsburg WFC,top,142,6.4545,59,2.6818,0.1127,0.493,9,0
+Liga F,Athletic Club Bilbao,top,118,3.9333,160,5.3333,0.0254,0.5763,3,4
+Liga F,Atletico Madrid W,top,188,6.2667,106,3.5333,0.1117,0.4043,9,3
+Liga F,Barcelona WFC,top,285,9.5,40,1.3333,0.2667,0.3193,15,0
+Liga F,CD Sporting de Huelva,bottom,80,2.6667,188,6.2667,0.0375,0.5125,3,12
+Liga F,Costa Adeje Tenerife,middle,122,4.0667,119,3.9667,0.0164,0.2869,5,5
+Liga F,FC Levante Badalona,bottom,131,4.3667,122,4.0667,0.0458,0.4656,4,6
+Liga F,Granada W,bottom,119,3.9667,140,4.6667,0.0756,0.479,3,4
+Liga F,Levante UD Femenino,top,140,4.6667,106,3.5333,0.0643,0.5286,6,4
+Liga F,Madrid CFF,top,152,5.0667,155,5.1667,0.0592,0.4342,5,12
+Liga F,Real Betis Balompié,middle,92,3.0667,184,6.1333,0.0543,0.337,3,5
+Liga F,Real Madrid CF W,top,183,6.1,104,3.4667,0.1749,0.3497,7,5
+Liga F,Real Sociedad de Fútbol,middle,120,4.0,123,4.1,0.1583,0.175,2,6
+Liga F,SD Eibar,middle,82,2.7333,169,5.6333,0.0,0.3902,2,7
+Liga F,Sevilla FC,middle,133,4.4333,120,4.0,0.0977,0.4361,11,5
+Liga F,Valencia CF,bottom,124,4.1333,159,5.3,0.1048,0.3871,5,7
+Liga F,Villarreal,bottom,82,2.7333,156,5.2,0.0854,0.4024,3,1
+NWSL,Angel City,middle,164,7.1304,92,4.0,0.0793,0.439,4,2
+NWSL,Chicago Red Stars,bottom,97,4.4091,124,5.6364,0.0515,0.3505,6,5
+NWSL,Houston Dash,bottom,97,4.4091,139,6.3182,0.0515,0.567,2,4
+NWSL,KC Current,bottom,97,4.4091,119,5.4091,0.1031,0.1856,1,7
+NWSL,NJ/NY Gotham FC,middle,146,5.84,83,3.32,0.1301,0.4589,2,5
+NWSL,North Carolina Courage,top,99,4.3043,94,4.087,0.0808,0.1818,0,3
+NWSL,Orlando Pride,middle,122,5.5455,113,5.1364,0.0164,0.5164,4,6
+NWSL,Portland Thorns,top,124,5.3913,130,5.6522,0.0242,0.3629,6,4
+NWSL,Racing Louisville FC,bottom,120,5.4545,107,4.8636,0.125,0.375,6,3
+NWSL,San Diego Wave,top,110,4.7826,130,5.6522,0.0455,0.3727,7,5
+NWSL,Seattle Reign,top,92,3.68,109,4.36,0.087,0.337,6,3
+NWSL,Washington Spirit,middle,92,4.1818,120,5.4545,0.0326,0.4783,6,3
+Serie A,AC Milan W,middle,186,7.1538,131,5.0385,0.086,0.4355,7,4
+Serie A,AS Roma W,top,195,7.5,67,2.5769,0.1949,0.2923,8,1
+Serie A,Como W,middle,98,3.7692,133,5.1154,0.0204,0.398,4,5
+Serie A,FC Internazionale Milano W,middle,138,5.3077,143,5.5,0.0725,0.3986,8,4
+Serie A,Fiorentina W,top,112,4.3077,109,4.1923,0.0982,0.4107,4,3
+Serie A,Juventus W,top,166,6.3846,108,4.1538,0.1145,0.4699,8,3
+Serie A,Napoli W,bottom,99,3.8077,173,6.6538,0.0101,0.5152,1,3
+Serie A,Pomigliano,bottom,82,3.1538,154,5.9231,0.0976,0.4634,2,11
+Serie A,Sampdoria W,bottom,95,3.6538,166,6.3846,0.0947,0.4105,1,7
+Serie A,Sassuolo W,middle,102,3.9231,89,3.4231,0.0392,0.4902,2,4
+WSL,Arsenal WFC,top,193,8.7727,53,2.4091,0.1347,0.544,10,4
+WSL,Aston Villa W,middle,96,4.3636,126,5.7273,0.1146,0.2604,8,7
+WSL,Brighton & Hove Albion WFC,bottom,92,4.1818,124,5.6364,0.0326,0.6087,6,9
+WSL,Bristol City WFC,bottom,60,2.7273,150,6.8182,0.0,0.5,3,12
+WSL,Chelsea FCW,top,157,7.1364,63,2.8636,0.1338,0.3694,9,5
+WSL,Everton LFC,middle,72,3.2727,129,5.8636,0.0417,0.3889,6,3
+WSL,Leicester City WFC,bottom,98,4.4545,135,6.1364,0.0612,0.5714,3,4
+WSL,Liverpool WFC,top,100,4.5455,126,5.7273,0.05,0.5,7,5
+WSL,Manchester City WFC,top,148,6.7273,69,3.1364,0.2365,0.3176,7,3
+WSL,Manchester United W,middle,128,5.8182,96,4.3636,0.0781,0.3438,9,6
+WSL,Tottenham Hotspur Women,middle,104,4.7273,113,5.1364,0.1154,0.4231,3,5
+WSL,West Ham United LFC,bottom,59,2.6818,123,5.5909,0.0847,0.3729,1,9

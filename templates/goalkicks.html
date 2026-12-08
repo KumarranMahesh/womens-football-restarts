@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play it short · Restarts</title>
+<meta name="description" content="What happened after {{kicks}} goal kicks in the WSL, Liga F, Frauen-Bundesliga, Serie A and NWSL, 2023/24. Long kicks were usually lost; short ones got teams further without costing them.">
+<meta property="og:title" content="Play it short">
+<meta property="og:description" content="{{long_lost}} in 100 long goal kicks were lost. {{wt_better}} of {{wt_teams}} teams got further playing short.">
+<style>
+{{fonts_css}}
+{{base_css}}
+.pitchbox{position:relative;width:100%;aspect-ratio:105/68;margin-top:28px}
+@media(max-width:620px){.pitchbox{aspect-ratio:68/105;max-height:640px;margin-inline:auto}}
+.pitchbox svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.strip{margin:18px 0 8px}
+.strip .top{display:flex;justify-content:space-between;gap:12px;font-size:16px}
+.strip .top span{color:var(--mute);font-size:14px;text-align:right}
+.strip .lane{position:relative;height:40px;margin-top:6px;border:2px solid var(--blue);border-radius:4px}
+.strip .lane::before{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:2px solid var(--blue)}
+.strip .lane i{position:absolute;top:6px;width:24px;height:24px;margin-left:-12px;border-radius:50%;background:var(--pink);mix-blend-mode:multiply;box-shadow:0 0 0 6px rgba(255,79,163,.25)}
+.strip .lane b{position:absolute;top:7px;font:900 20px/1 Anybody,sans-serif;font-stretch:75%;white-space:nowrap}
+.lanes-axis{display:flex;justify-content:space-between;font-size:13px;color:var(--mute)}
+.danger .row{grid-template-columns:minmax(0,170px) minmax(0,1fr)}
+.danger .bar{height:44px}.danger .bar b{font:900 32px/1 Anybody,sans-serif;font-stretch:75%}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="mast">
+    <a class="logo" href="index.html">RESTARTS<i>.</i></a>
+    <nav><a href="goal-kicks.html" aria-current="page">Goal kicks</a><a href="corners.html">Corners</a><span class="mute">by Kumarran Mahesh</span></nav>
+  </div>
+  <div class="hero">
+    <h1>Play it short.</h1>
+    <p class="deck">I followed all {{kicks}} goal kicks from the WSL, Liga F, Frauen-Bundesliga, Serie A and NWSL in 2023/24. Long ones were mostly lost. Short ones got teams up the pitch more often, and didn't cost them at the back.</p>
+    <p class="by">Data: StatsBomb free data, {{matches}} matches.</p>
+    <div class="pitchbox" id="pitch" role="img" aria-label="Pitch. A short goal kick reaches a teammate {{short_reach}} times in 100. A long one comes down about {{dom_land}} metres out and is won {{long_won}} times in 100."></div>
+    <div class="stickers">
+      <div class="sticker"><b>{{long_lost}}%</b><span>of long goal kicks were lost before a teammate touched the ball</span></div>
+      <div class="sticker"><b>{{wt_better}} of {{wt_teams}}</b><span>teams reached the final third more often when they went short</span></div>
+      <div class="sticker"><b>{{against_short}} v {{against_long}}</b><span>shots conceded per 100 kicks, short v long. No extra danger.</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="sec wrap two" style="margin-top:56px">
+  <div>
+    <h2>Going long is a coin toss at halfway</h2>
+    <p>A long goal kick in these leagues came down about {{dom_land}} m out, just short of halfway. The kicking team won the first touch {{long_won}} times in 100.</p>
+    <p>At the men's Euro 2024 the first touch was just as even ({{men_won}} in 100). The ball just came down {{land_gap}} m further forward, in the other team's half.</p>
+    <p class="small">The Euros are short tournaments, so treat that comparison as a rough guide.</p>
+  </div>
+  <div id="strips" aria-label="Where long goal kicks come down"></div>
+</section>
+
+<section class="sec wrap two">
+  <div>
+    <h2>Short gets you further. Almost everyone.</h2>
+    <p>Better teams play short more, so I compared each team with itself: its short kicks against its long ones.</p>
+    <p>{{wt_better}} of {{wt_teams}} teams got into the final third more often after a short kick. The top third of each table gained most ({{t_top_better}} of {{t_top_teams}}), but it held lower down too.</p>
+    <span class="note">every tier gained</span>
+  </div>
+  <div>
+    <div class="key"><span><i style="background:var(--pink)"></i>after long kicks</span><span><i style="background:var(--blue)"></i>after short kicks</span></div>
+    <div id="tiers"></div>
+    <p class="small" style="margin-top:12px">Times the team reached the final third, per 100 goal kicks. Averages of each team's own rates, so they differ a little from the all-kick totals.</p>
+  </div>
+</section>
+
+<section class="sec wrap two">
+  <div>
+    <h2>And it didn't cost them</h2>
+    <p>The worry with playing out is losing it near your own goal. It barely showed up: shots conceded in the 30 seconds after the kick were about the same either way.</p>
+    <p>On average, no tier of team conceded more after playing short.</p>
+  </div>
+  <div class="bars danger" id="danger"></div>
+</section>
+
+<section class="sec wrap two">
+  <div>
+    <h2>A high press shrinks the gain</h2>
+    <p>Against teams that pressed high, short kicks gained {{pr_high_diff}} final-third entries per 100 instead of {{pr_low_diff}}. Still ahead for {{pr_high_better}} of {{pr_high_teams}} teams.</p>
+    <p>That's the match to have one rehearsed long kick ready.</p>
+  </div>
+  <div>
+    <div class="key"><span><i style="background:var(--pink)"></i>after long kicks</span><span><i style="background:var(--blue)"></i>after short kicks</span></div>
+    <div id="press"></div>
+    <p class="small" style="margin-top:12px">High press: matches where the opponent did more of its pressing near the kicker's goal than in the median match.</p>
+  </div>
+</section>
+
+<section class="sec wrap two">
+  <div>
+    <h2>Who goes long</h2>
+    <p>Lower-table teams went long most: {{t_bot_long}} of their goal kicks, against {{t_top_long}} for the top third.</p>
+    <p>Huelva went long {{huelva_long}} of the time. Wolfsburg, {{wolfsburg_long}}.</p>
+  </div>
+  <div class="bars" id="leagues" aria-label="Share of goal kicks that went long, by league"></div>
+</section>
+
+<section class="sec wrap" id="teams">
+  <h2>Find your team</h2>
+  <p>All {{wt_teams}} teams. Most have a few hundred goal kicks, so don't read much into gaps of a few points.</p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search a team" aria-label="Search a team">
+    <select id="lg" aria-label="League"><option value="">All leagues</option></select>
+  </div>
+  <div class="scroll">
+    <table class="t" id="tbl">
+      <thead><tr>
+        <th><button data-k="team">Team</button></th>
+        <th><button data-k="league">League</button></th>
+        <th><button data-k="per_match">Goal kicks per game</button></th>
+        <th><button data-k="long_share" aria-sort="descending">Went long</button></th>
+        <th><button data-k="long_won">Long ones won</button></th>
+        <th><button data-k="short_f3">Final third after short</button></th>
+        <th><button data-k="long_f3">Final third after long</button></th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <button class="more" id="more" type="button">Show all</button>
+</section>
+
+<section class="sec wrap">
+  <h2>If I were the coach</h2>
+  <div class="tips">
+    <div><b>Treat a long kick as a 50/50 at halfway.</b><p>It's won {{long_won}} times in 100. Put bodies where it lands and plan for the second ball.</p></div>
+    <div><b>Playing short is safer than it feels.</b><p>{{against_short}} shots conceded per 100 short kicks, {{against_long}} per 100 long.</p></div>
+    <div><b>Keep one long kick for the press.</b><p>Against high-pressing teams the gain from going short more than halved.</p></div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <h2>How I counted</h2>
+  <div class="how">
+    <p><b>Data.</b> StatsBomb's free event data: every match of the 2023/24 WSL, Liga F, Frauen-Bundesliga and Serie A, and the 2023 NWSL, play-offs included. {{matches}} matches. Goals match every official score.</p>
+    <p><b>Long.</b> {{long_threshold}} m or more. The typical long kick travelled {{median_len}} m.</p>
+    <p><b>Lost.</b> The ball went to the other team or out of play before a teammate touched it.</p>
+    <p><b>Final third.</b> The kicking team did anything in the attacking third before losing the ball.</p>
+    <p><b>Shots conceded.</b> Any opposition shot within 30 seconds of the kick.</p>
+    <p><b>Fair comparisons.</b> Teams are compared with themselves, using those with at least 15 short and 15 long kicks. Tiers split each regular-season table into thirds.</p>
+    <p><b>Code.</b> <a href="https://github.com/KumarranMahesh/womens-football-restarts">github.com/KumarranMahesh/womens-football-restarts</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap cols">
+    <div>
+      <h2>Want this for <span>your</span> team?</h2>
+      <p>I'm Kumarran. I'll run the same review on your own matches: goal kicks, corners, whatever restarts you want to fix.</p>
+      <a class="next" href="corners.html">Next: corners →</a>
+    </div>
+    <div class="contact">
+      <span>kumarranatwork@gmail.com</span>
+      <a href="https://linkedin.com/in/kumarranmahesh">linkedin.com/in/kumarranmahesh</a>
+      <a href="https://x.com/kumarranmahesh">x.com/kumarranmahesh</a>
+    </div>
+  </div>
+</footer>
+
+<script id="data" type="application/json">{{data_json}}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById("data").textContent);
+const pct = v => Math.round(v * 100);
+const one = v => (Math.round(v * 1000) / 10).toFixed(1);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+/* pitch: x = metres from the kicker's goal line, y = metres across */
+const box = document.getElementById("pitch");
+const drawPitch = () => {
+  const W = box.clientWidth, H = box.clientHeight;
+  if (!W || !H) return;
+  const tall = H > W, blue = css("--blue"), pink = css("--pink"), ink = css("--ink"), paper = css("--paper");
+  const P = (x, y) => tall ? [y / 68 * W, H - x / 105 * H] : [x / 105 * W, y / 68 * H];
+  const m = tall ? W / 68 : W / 105, fs = Math.max(14, Math.min(22, m * 2.6));
+  const rect = (x0, y0, x1, y1, extra = "") => { const [a, b] = P(x0, y0), [c, d] = P(x1, y1); return `<rect x="${Math.min(a, c)}" y="${Math.min(b, d)}" width="${Math.abs(c - a)}" height="${Math.abs(d - b)}" ${extra}/>`; };
+  const pt = (x, y) => P(x, y).join(" ");
+  const K = [5.5, 30], S = [15, 51], L = [50, 24];
+  let s = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
+    <defs><pattern id="ht" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.6" fill="${blue}" opacity=".55"/></pattern>
+    <pattern id="hp" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.1" fill="${pink}"/></pattern>
+    <marker id="ab" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${blue}"/></marker>
+    <marker id="ap" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="${pink}"/></marker></defs>`;
+  s += rect(70, 0, 105, 68, `fill="url(#ht)"`);
+  s += `<g fill="none" stroke="${blue}" stroke-width="2" stroke-linejoin="round">` + rect(0, 0, 105, 68) + rect(0, 13.84, 16.5, 54.16) + rect(0, 24.84, 5.5, 43.16) + rect(88.5, 13.84, 105, 54.16) + rect(99.5, 24.84, 105, 43.16);
+  s += `<path d="M${pt(52.5, 0)} L${pt(52.5, 68)}"/><circle cx="${P(52.5, 34)[0]}" cy="${P(52.5, 34)[1]}" r="${9.15 * m}"/></g>`;
+  s += `<circle cx="${P(...L)[0]}" cy="${P(...L)[1]}" r="${7 * m}" fill="url(#hp)" style="mix-blend-mode:multiply"/>`;
+  s += `<path d="M${pt(...K)} Q${pt(24, 2)} ${pt(L[0] - 2.5, L[1] - 1)}" fill="none" stroke="${pink}" stroke-width="${Math.max(3, m * .55)}" stroke-dasharray="1 ${m * 1.6}" stroke-linecap="round" marker-end="url(#ap)"/>`;
+  s += `<path d="M${pt(...K)} L${pt(S[0] - .9, S[1] - 1.5)}" stroke="${blue}" stroke-width="${Math.max(4, m * .7)}" stroke-linecap="round" marker-end="url(#ab)"/>`;
+  s += `<circle cx="${P(...K)[0]}" cy="${P(...K)[1]}" r="${Math.max(6, m * .9)}" fill="${ink}"/>`;
+  const label = (x, y, lines, anchor = "start") => {
+    const [a, b] = P(x, y);
+    return `<text x="${a}" y="${b}" text-anchor="${anchor}" font-family="Permanent Marker" font-size="${fs}" fill="${ink}" style="paint-order:stroke;stroke:${paper};stroke-width:6px;stroke-linejoin:round">` +
+      lines.map((t, i) => `<tspan x="${a}" dy="${i ? fs * 1.15 : 0}">${esc(t)}</tspan>`).join("") + "</text>";
+  };
+  const sh = D.by_type.short, lg = D.by_type.long;
+  if (tall) {
+    s += label(19, 46, ["short:", `${pct(sh.reach_teammate)}% find`, "a teammate"], "end");
+    s += label(40, 37, ["long: lands", `~${Math.round(D.domestic_median_landing_m)} m out,`, `won ${pct(lg.reach_teammate)}%`]);
+    s += label(77, 34, ["final third"], "middle");
+  } else {
+    s += label(17.5, 57, [`short: ${pct(sh.reach_teammate)}%`, "find a teammate"]);
+    s += label(58, 33, ["long: lands", `~${Math.round(D.domestic_median_landing_m)} m out, won ${pct(lg.reach_teammate)}%`]);
+    s += label(87.5, 7, ["final third"], "middle");
+  }
+  box.innerHTML = s + "</svg>";
+};
+const roPitch = new ResizeObserver(drawPitch); roPitch.observe(box);
+if (document.fonts) document.fonts.ready.then(drawPitch);
+
+/* where long kicks land */
+const lanes = [["Five women's leagues", D.domestic_median_landing_m, D.by_type.long.reach_teammate],
+  ...[...D.euros].sort((a, b) => a.median_landing_m - b.median_landing_m).map(e => [e.tournament, e.median_landing_m, e.won_first])];
+document.getElementById("strips").innerHTML = lanes.map(([n, m, w]) => {
+  const x = m / 105 * 100;
+  return `<div class="strip"><div class="top"><b>${esc(n)}</b><span>first touch won ${pct(w)} in 100</span></div><div class="lane"><i style="left:${x}%"></i><b style="left:calc(${x}% + 20px)">${Math.round(m)} m</b></div></div>`;
+}).join("") + `<div class="lanes-axis"><span>own goal line</span><span>halfway</span><span>105 m</span></div>`;
+
+/* dumbbells */
+const dumbbells = (el, rows, lo, hi) => {
+  const x = v => (v - lo) / (hi - lo) * 100, ticks = [];
+  for (let v = lo; v <= hi + 1e-9; v += 0.05) ticks.push(v);
+  el.innerHTML = `<div class="axis"><span></span><div>${ticks.map(v => `<span style="left:${x(v)}%">${pct(v)}</span>`).join("")}</div><span></span></div>` +
+    rows.map(r => `<div class="db"><div class="lab"><b>${esc(r.label)}</b><small>${esc(r.sub)}</small></div>
+      <div class="track"><span class="ln" style="left:${x(r.b)}%;width:${x(r.a) - x(r.b)}%"></span>
+        <span class="d" style="left:${x(r.b)}%;background:var(--pink)"></span><span class="d" style="left:${x(r.a)}%;background:var(--blue)"></span>
+        <span class="v l" style="left:${x(r.b)}%">${one(r.b)}</span><span class="v r" style="left:${x(r.a)}%">${one(r.a)}</span></div>
+      <div class="res"><b>+${((Math.round(r.a * 1000) - Math.round(r.b * 1000)) / 10).toFixed(1)}</b><small>${r.better} of ${r.teams} teams better short</small></div></div>`).join("");
+};
+const W = D.within_team.final_third, T = D.tiers, Pr = D.press;
+dumbbells(document.getElementById("tiers"), [
+  {label: "All teams", sub: `${W.teams} teams`, a: W.rate_a, b: W.rate_b, better: W.better, teams: W.teams},
+  {label: "Top third", sub: "of the table", a: T.top.rate_a, b: T.top.rate_b, better: T.top.better, teams: T.top.teams},
+  {label: "Middle third", sub: "of the table", a: T.middle.rate_a, b: T.middle.rate_b, better: T.middle.better, teams: T.middle.teams},
+  {label: "Bottom third", sub: "of the table", a: T.bottom.rate_a, b: T.bottom.rate_b, better: T.bottom.better, teams: T.bottom.teams}
+], 0.15, 0.45);
+dumbbells(document.getElementById("press"), [
+  {label: "High press", sub: "half of matches", a: Pr.high.rate_a, b: Pr.high.rate_b, better: Pr.high.better, teams: Pr.high.teams},
+  {label: "Lower press", sub: "the other half", a: Pr.low.rate_a, b: Pr.low.rate_b, better: Pr.low.better, teams: Pr.low.teams}
+], 0.15, 0.45);
+
+/* danger */
+const sa = D.by_type.short.shot_against_30s * 100, la = D.by_type.long.shot_against_30s * 100;
+document.getElementById("danger").innerHTML = [["After short kicks", sa, "var(--blue)"], ["After long kicks", la, "var(--pink)"]]
+  .map(([n, v, c]) => `<div class="row"><span>${n}</span><div class="bar"><i style="width:${v / 8 * 100}%;background:${c}"></i><b>${v.toFixed(1)}</b></div></div>`).join("") +
+  `<p class="small">Shots conceded within 30 seconds, per 100 goal kicks</p>`;
+
+/* leagues */
+document.getElementById("leagues").innerHTML = [...D.leagues].sort((a, b) => b.long_share - a.long_share)
+  .map(l => `<div class="row"><span>${esc(l.league)}</span><div class="bar"><i style="width:${l.long_share * 140}%;background:var(--pink)"></i><b>${pct(l.long_share)}%</b></div></div>`).join("") +
+  `<p class="small">Share of goal kicks that went long</p>`;
+
+/* team table */
+const rows = D.table, tbody = document.querySelector("#tbl tbody"), q = document.getElementById("q"), lgSel = document.getElementById("lg"), more = document.getElementById("more");
+[...new Set(rows.map(r => r.league))].sort().forEach(l => lgSel.insertAdjacentHTML("beforeend", `<option>${esc(l)}</option>`));
+let key = "long_share", dir = -1, all = false;
+const cell = v => v == null ? "–" : `${pct(v)}%`;
+const render = () => {
+  const term = q.value.trim().toLowerCase(), L = lgSel.value;
+  const list = rows.filter(r => (!L || r.league === L) && (!term || r.team.toLowerCase().includes(term)))
+    .sort((a, b) => (typeof a[key] === "string" ? a[key].localeCompare(b[key]) : (a[key] ?? -1) - (b[key] ?? -1)) * dir);
+  const cut = !all && !term && !L && list.length > 12;
+  more.hidden = !cut; more.textContent = `Show all ${list.length} teams`;
+  tbody.innerHTML = (cut ? list.slice(0, 12) : list).map(r => `<tr><td>${esc(r.team)}</td><td>${esc(r.league)}</td><td>${r.per_match.toFixed(1)}</td><td>${cell(r.long_share)}</td><td>${cell(r.long_won)}</td><td>${cell(r.short_f3)}</td><td>${cell(r.long_f3)}</td></tr>`).join("")
+    || `<tr><td colspan="7" style="text-align:left">No team by that name.</td></tr>`;
+};
+document.querySelectorAll("#tbl th button").forEach(b => b.addEventListener("click", () => {
+  const k = b.dataset.k;
+  dir = key === k ? -dir : (k === "team" || k === "league" ? 1 : -1); key = k;
+  document.querySelectorAll("#tbl th button").forEach(x => x.removeAttribute("aria-sort"));
+  b.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending");
+  render();
+}));
+more.addEventListener("click", () => { all = true; render(); });
+q.addEventListener("input", render); lgSel.addEventListener("change", render);
+render();
+}
+</script>
+</body>
+</html>

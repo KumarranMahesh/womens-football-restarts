@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aim for the spot · Restarts</title>
+<meta name="description" content="{{corners}} corners from the WSL, Liga F, Frauen-Bundesliga, Serie A and NWSL, 2023/24, sorted by where the first touch landed.">
+<meta property="og:title" content="Aim for the spot">
+<meta property="og:description" content="Corners first touched around the penalty spot were worth {{spot_xg}} expected goals per 100. Near-post ones, {{near_xg}}.">
+<style>
+{{fonts_css}}
+{{base_css}}
+.boxfig{position:relative;width:100%;aspect-ratio:64/30;margin-top:30px}
+@media(max-width:620px){.boxfig{aspect-ratio:52/40}}
+.boxfig svg,.scat svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.boxkey{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;color:var(--mute);margin-top:10px}
+.zt{border-collapse:collapse;width:100%;font-size:15px}
+.zt th,.zt td{padding:8px 6px;border-bottom:1px solid var(--rule);text-align:right}
+.zt th:first-child,.zt td:first-child{text-align:left}
+.zt th{font-size:13px;border-bottom:2px solid var(--ink);vertical-align:bottom}
+.zt td:last-child{font-weight:700}
+.sc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:640px){.sc{grid-template-columns:minmax(0,1fr)}}
+.sc h3{font-weight:900;font-stretch:80%;font-size:26px;margin-bottom:4px}
+.sc p{font-size:14px;color:var(--mute);margin:0 0 6px}
+.scat{position:relative;height:290px}
+.seg .bar{gap:2px}.seg .bar i:first-child{border-radius:6px 0 0 6px}.seg .bar i{border-radius:0}.seg .bar i:nth-child(3){border-radius:0 6px 6px 0}.seg .bar b{margin-left:8px}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="mast">
+    <a class="logo" href="index.html">RESTARTS<i>.</i></a>
+    <nav><a href="goal-kicks.html">Goal kicks</a><a href="corners.html" aria-current="page">Corners</a><span class="mute">by Kumarran Mahesh</span></nav>
+  </div>
+  <div class="hero">
+    <h1>Aim for the spot.</h1>
+    <p class="deck">{{corners}} corners from the WSL, Liga F, Frauen-Bundesliga, Serie A and NWSL in 2023/24, sorted by where the first touch landed. Get it to the penalty spot and a corner was worth two-thirds more than one met at the near post.</p>
+    <p class="by">Data: StatsBomb free data, {{matches}} matches.</p>
+    <div class="boxfig" id="box" role="img" aria-label="Penalty area from above. Expected goals per 100 corners by first-touch zone: penalty spot {{spot_xg}}, far post {{far_xg}}, six-yard box {{six_xg}}, near post {{near_xg}}."></div>
+    <div class="boxkey"><span><b>Big number:</b> expected goals per 100 corners first touched there. 5.6 means about five or six goals from 100 corners like that.</span><span><b>Small:</b> share of all corners.</span></div>
+    <div class="stickers" style="margin-top:22px">
+      <div class="sticker"><b>{{sp_share}}</b><span>of all goals came from set pieces</span></div>
+      <div class="sticker"><b>1 in {{corners_per_goal}}</b><span>corners ended in a goal</span></div>
+      <div class="sticker"><b>{{six_att}}</b><span>of six-yard-box first touches went to an attacker. It's the keeper's box.</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="sec wrap two" style="margin-top:56px">
+  <div>
+    <h2>A quarter of all goals</h2>
+    <p>{{sp_goals}} of {{goals}} goals came from corners, free kicks or penalties. Corners gave the most: {{corner_goals}}, against {{pen_goals}} penalties and {{fk_goals}} from free kicks.</p>
+    <p>The Frauen-Bundesliga leaned on them most, Liga F least. Take Barcelona's 137 goals out and Liga F's share hardly moves.</p>
+  </div>
+  <div>
+    <div class="key"><span><i style="background:var(--blue);border-radius:3px"></i>corners</span><span><i style="background:var(--pink);border-radius:3px"></i>free kicks</span><span><i style="background:var(--ink);border-radius:3px"></i>penalties</span></div>
+    <div class="bars seg" id="leagues"></div>
+    <p class="small">Share of each league's goals. A corner goal is one scored in the same attack within 20 seconds of the kick.</p>
+  </div>
+</section>
+
+<section class="sec wrap two">
+  <div>
+    <h2>The near post is a traffic jam</h2>
+    <p>At the near post, attackers won the first touch {{near_att}} of the time. Around the spot, {{spot_att}}. That's most of the gap.</p>
+    <p>Compare each team with itself and spot corners beat near-post ones for {{sn_better}} of {{sn_teams}} teams.</p>
+    <p>The six-yard box belongs to the keeper. Attackers won {{six_att}} of first touches there and the keeper got there first on {{six_gk}}. When an attacker did win it, it was the best chance going: {{six_att_xg}} per 100.</p>
+  </div>
+  <div class="scroll">
+    <table class="zt" id="zones">
+      <thead><tr><th>First touch</th><th>Share of corners</th><th>Attacker won it</th><th>Led to a shot</th><th>Expected goals per 100</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec wrap two">
+  <div>
+    <h2>Short corners gave less</h2>
+    <p>Only {{short_share}} of corners went short, and they made fewer chances. Of the {{sh_teams}} teams that tried at least eight, {{sh_better}} got more from their direct ones.</p>
+    <p>Barcelona ({{barca_short}} short) and Manchester City ({{city_short}}) did it most. It keeps the ball. It doesn't make chances.</p>
+  </div>
+  <div class="bars" id="short"></div>
+</section>
+
+<section class="sec wrap two">
+  <div>
+    <h2>Judge the delivery, not the goals</h2>
+    <p>I split each team's corners into two random halves. Where the ball landed matched up well between the halves. The chances it made barely did.</p>
+    <p>So one season of corner goals is mostly luck. Where your deliveries land isn't, and you can coach it.</p>
+    <p class="small">{{rel_teams}} teams with 60+ corners. Match between halves, averaged over 300 random splits: {{rel_pattern}} for where corners land, {{rel_result}} for chances made (1 is a perfect match, 0 no link). One split drawn.</p>
+  </div>
+  <div class="sc">
+    <div><h3>Habits repeat</h3><p>Share of corners first touched at the near post or in the six-yard box</p><div class="scat" id="s1" role="img" aria-label="Each team's two halves line up closely"></div></div>
+    <div><h3>Results don't</h3><p>Expected goals per 100 corners</p><div class="scat" id="s2" role="img" aria-label="Each team's two halves are scattered"></div></div>
+  </div>
+</section>
+
+<section class="sec wrap" id="teams">
+  <h2>Find your team</h2>
+  <p>Goals from corners swing on a few chances, so read them as a record, not a rating. The delivery column is the steadier one.</p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search a team" aria-label="Search a team">
+    <select id="lg" aria-label="League"><option value="">All leagues</option></select>
+  </div>
+  <div class="scroll">
+    <table class="t" id="tbl">
+      <thead><tr>
+        <th><button data-k="team">Team</button></th>
+        <th><button data-k="league">League</button></th>
+        <th><button data-k="per_match" aria-sort="descending">Corners per game</button></th>
+        <th><button data-k="against_per_match">Conceded per game</button></th>
+        <th><button data-k="short">Played short</button></th>
+        <th><button data-k="crowded">To near post or six-yard box</button></th>
+        <th><button data-k="goals">Goals for</button></th>
+        <th><button data-k="goals_against">Goals against</button></th>
+      </tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <button class="more" id="more" type="button">Show all</button>
+  <p class="small" style="margin-top:12px">Near post or six-yard box: where the first touch happened, by either team. Counts include play-offs and second phases.</p>
+</section>
+
+<section class="sec wrap">
+  <h2>If I were the coach</h2>
+  <div class="tips">
+    <div><b>Beat the first defender.</b><p>Spot corners led to a shot {{spot_shot}} of the time. Near-post ones, {{near_shot}}.</p></div>
+    <div><b>Six-yard box? Bring a plan for the keeper.</b><p>Attackers won {{six_att}} of first touches there. It only pays with a runner timed to beat the keeper.</p></div>
+    <div><b>Track deliveries, not goals.</b><p>Corner goals come too slowly to judge a season by. Where the ball lands and who wins it first, you can check every week.</p></div>
+  </div>
+</section>
+
+<section class="sec wrap">
+  <h2>How I counted</h2>
+  <div class="how">
+    <p><b>Data.</b> StatsBomb's free event data: every match of the 2023/24 WSL, Liga F, Frauen-Bundesliga and Serie A, and the 2023 NWSL, play-offs included. {{matches}} matches.</p>
+    <p><b>What a corner was worth.</b> The attacking team's shots in the same attack within 20 seconds, which covers more than nine in ten of the shots that follow a corner. Penalties are counted on their own, never twice.</p>
+    <p><b>First touch.</b> Where the delivery ended, by either team. It's where the ball arrived, not where it was aimed. Short means under 14 m.</p>
+    <p><b>Expected goals.</b> StatsBomb's model. It rates each chance by where and how it was taken, so it rewards good chances, not lucky finishes.</p>
+    <p><b>Fair comparisons.</b> Zone and short-corner results compare each team with itself.</p>
+    <p><b>Limits.</b> No player positions in the free data, so marking and blocks can't be seen. One season per league.</p>
+    <p><b>Code.</b> <a href="https://github.com/KumarranMahesh/womens-football-restarts">github.com/KumarranMahesh/womens-football-restarts</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap cols">
+    <div>
+      <h2>Want this for <span>your</span> team?</h2>
+      <p>I'm Kumarran. I'll run the same review on your own matches: corners, goal kicks, whatever restarts you want to fix.</p>
+      <a class="next" href="goal-kicks.html">Also: goal kicks →</a>
+    </div>
+    <div class="contact">
+      <span>kumarranatwork@gmail.com</span>
+      <a href="https://linkedin.com/in/kumarranmahesh">linkedin.com/in/kumarranmahesh</a>
+      <a href="https://x.com/kumarranmahesh">x.com/kumarranmahesh</a>
+    </div>
+  </div>
+</footer>
+
+<script id="data" type="application/json">{{data_json}}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById("data").textContent);
+const pct = v => Math.round(v * 100);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const Z = Object.fromEntries(D.zones.map(z => [z.zone, z]));
+
+/* penalty box from above, goal at the top, corner taken from the left */
+const box = document.getElementById("box");
+const ZONES = [["Near post", 18, 36, 0, 6, "Near post", "Near post"], ["Six-yard box, central", 36, 44, 0, 6, "Six-yard box", "6-yd box"],
+  ["Far post", 44, 62, 0, 6, "Far post", "Far post"], ["Near side, edge of six-yard box", 18, 36, 6, 18, "Near side", "Near side"],
+  ["Penalty spot area", 36, 44, 6, 18, "Penalty spot", "Spot"], ["Far side of the box", 44, 62, 6, 18, "Far side", "Far side"]];
+const drawBox = () => {
+  const W = box.clientWidth, H = box.clientHeight;
+  if (!W || !H) return;
+  const sm = W < 600, notes = W >= 860, blue = css("--blue"), pink = css("--pink"), ink = css("--ink"), paper = css("--paper");
+  const y0 = sm ? 14 : notes ? -2 : 6, y1 = sm ? 66 : notes ? 82 : 74, top = 16;
+  const X = y => (y - y0) / (y1 - y0) * W;
+  const Y = d => top + (H - top) * (d <= 6 ? d / 6 * .34 : d <= 18 ? .34 + (d - 6) / 12 * .46 : .8 + (d - 18) / 10 * .2);
+  const vals = ZONES.map(z => Z[z[0]].xg100), lo = Math.min(...vals), hi = Math.max(...vals);
+  const big = sm ? 26 : 44, fs = sm ? 12 : 15;
+  let s = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg"><defs>`;
+  ZONES.forEach(([z], i) => {
+    const r = 1.1 + 2.9 * (Z[z].xg100 - lo) / (hi - lo);
+    s += `<pattern id="z${i}" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="${r.toFixed(2)}" fill="${pink}"/></pattern>`;
+  });
+  s += `<marker id="ar" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="${ink}"/></marker></defs>`;
+  ZONES.forEach(([z, a, b, d1, d2], i) => s += `<rect x="${X(a) + 2}" y="${Y(d1) + 2}" width="${X(b) - X(a) - 4}" height="${Y(d2) - Y(d1) - 4}" rx="6" fill="url(#z${i})" style="mix-blend-mode:multiply"><title>${esc(z)}: ${Z[z].xg100.toFixed(1)} per 100, ${pct(Z[z].share)}% of corners</title></rect>`);
+  s += `<g fill="none" stroke="${blue}" stroke-width="2"><path d="M0 ${top} H${W}"/><rect x="${X(18)}" y="${top}" width="${X(62) - X(18)}" height="${Y(18) - top}"/><rect x="${X(30)}" y="${top}" width="${X(50) - X(30)}" height="${Y(6) - top}"/>`;
+  const arc = []; for (let a = -53; a <= 53; a += 3) arc.push(`${X(40 + 10 * Math.sin(a * Math.PI / 180)).toFixed(1)},${Y(12 + 10 * Math.cos(a * Math.PI / 180)).toFixed(1)}`);
+  s += `<polyline points="${arc.join(" ")}"/></g><rect x="${X(36.34)}" y="2" width="${X(43.66) - X(36.34)}" height="${top - 2}" fill="none" stroke="${ink}" stroke-width="3"/>`;
+  s += `<path d="M2 ${top + 2} Q${X(26)} ${Y(1)} ${X(39)} ${Y(10)}" fill="none" stroke="${pink}" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>`;
+  const t = (x, y, txt, size, opts = "") => `<text x="${x}" y="${y}" font-size="${size}" text-anchor="middle" fill="${ink}" style="paint-order:stroke;stroke:${paper};stroke-width:5px;stroke-linejoin:round" ${opts}>${esc(txt)}</text>`;
+  ZONES.forEach(([z, a, b, d1, d2, name, short]) => {
+    const mx = (X(a) + X(b)) / 2, narrow = X(b) - X(a) < (sm ? 80 : 120);
+    s += t(mx, Y(d1) + fs + 8, narrow ? short : name, fs, `font-weight="700"`);
+    s += t(mx, (Y(d1) + Y(d2)) / 2 + big * .38 + 4, Z[z].xg100.toFixed(1), big, `font-family="Anybody" font-weight="900"`);
+    s += t(mx, Y(d2) - 9, `${pct(Z[z].share)}%`, fs - 1);
+  });
+  if (notes) {
+    const mk = (x, y, txt, anchor) => `<text x="${x}" y="${y}" text-anchor="${anchor}" font-family="Permanent Marker" font-size="20" fill="${blue}" transform="rotate(-3 ${x} ${y})">${esc(txt)}</text>`;
+    s += mk(X(66), Y(4), "keeper's zone", "start") + `<path d="M${X(65.6)} ${Y(3.2)} Q${X(56)} ${Y(-2)} ${X(42.6)} ${Y(2.2)}" fill="none" stroke="${blue}" stroke-width="2" marker-end="url(#ar)"/>`;
+    s += mk(X(66), Y(14), "sweet spot", "start") + `<path d="M${X(65.6)} ${Y(13.4)} Q${X(55)} ${Y(17.5)} ${X(44.6)} ${Y(13)}" fill="none" stroke="${blue}" stroke-width="2" marker-end="url(#ar)"/>`;
+    s += mk(X(8.5), Y(9.5), "traffic jam", "middle") + `<path d="M${X(10)} ${Y(7.4)} Q${X(13)} ${Y(3)} ${X(19.5)} ${Y(3)}" fill="none" stroke="${blue}" stroke-width="2" marker-end="url(#ar)"/>`;
+  }
+  s += t(W / 2, Y(26) - (sm ? 14 : 8), `Short corners ${Z["Short"].xg100.toFixed(1)} · first touch outside the box ${Z["Outside the box"].xg100.toFixed(1)}`, fs);
+  box.innerHTML = s + "</svg>";
+};
+const roBox = new ResizeObserver(drawBox); roBox.observe(box);
+if (document.fonts) document.fonts.ready.then(drawBox);
+
+/* set-piece share by league */
+document.getElementById("leagues").innerHTML = [...D.leagues].sort((a, b) => (b.corners + b.free_kicks + b.penalties) / b.goals - (a.corners + a.free_kicks + a.penalties) / a.goals).map(l => {
+  const parts = [[l.corners, "var(--blue)", "corners"], [l.free_kicks, "var(--pink)", "free kicks"], [l.penalties, "var(--ink)", "penalties"]];
+  const tot = (l.corners + l.free_kicks + l.penalties) / l.goals;
+  return `<div class="row"><span>${esc(l.league)}</span><div class="bar">${parts.map(([v, c, n]) => `<i style="width:${v / l.goals * 260}%;background:${c}" title="${n}: ${v} of ${l.goals} goals"></i>`).join("")}<b>${pct(tot)}%</b></div></div>`;
+}).join("");
+
+/* zone table */
+const zname = {"Six-yard box, central": "Six-yard box", "Near side, edge of six-yard box": "Near side of the box", "Short": "Played short"};
+document.querySelector("#zones tbody").innerHTML = [...D.zones].sort((a, b) => b.xg100 - a.xg100).map(z =>
+  `<tr><td>${esc(zname[z.zone] || z.zone)}</td><td>${pct(z.share)}%</td><td>${z.zone === "Short" ? "–" : pct(z.att_first) + "%"}</td><td>${pct(z.shot_rate)}%</td><td>${z.xg100.toFixed(1)}</td></tr>`).join("");
+
+/* short vs direct */
+document.getElementById("short").innerHTML = [["Direct into the box", D.xg100_direct, "var(--blue)", 1 - D.short_share], ["Played short", D.xg100_short, "var(--pink)", D.short_share]]
+  .map(([n, v, c, sh]) => `<div class="row"><span>${n}<br><small class="mute">${pct(sh)}% of corners</small></span><div class="bar" style="height:44px"><i style="width:${v / 6 * 100}%;background:${c}"></i><b style="font:900 32px/1 Anybody,sans-serif;font-stretch:75%">${v.toFixed(1)}</b></div></div>`).join("") +
+  `<p class="small">Expected goals per 100 corners</p>`;
+
+/* split-half scatters */
+const ex = D.reliability.example;
+const scatter = (el, fa, fb, fmt, lo, hi, step, r) => () => {
+  const W = el.clientWidth, H = el.clientHeight, m = {l: 44, r: 10, t: 10, b: 36};
+  if (!W || !H) return;
+  const blue = css("--blue"), mute = css("--mute"), rule = css("--rule"), ink = css("--ink");
+  const x = v => m.l + (Math.min(Math.max(v, lo), hi) - lo) / (hi - lo) * (W - m.l - m.r), y = v => H - m.b - (Math.min(Math.max(v, lo), hi) - lo) / (hi - lo) * (H - m.t - m.b);
+  let s = `<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">`;
+  for (let v = lo; v <= hi + 1e-9; v += step) s += `<line x1="${m.l}" x2="${W - m.r}" y1="${y(v)}" y2="${y(v)}" stroke="${rule}"/><text x="${m.l - 6}" y="${y(v) + 4}" font-size="12" text-anchor="end" fill="${mute}">${fmt(v)}</text><text x="${x(v)}" y="${H - m.b + 16}" font-size="12" text-anchor="middle" fill="${mute}">${fmt(v)}</text>`;
+  s += `<line x1="${x(lo)}" y1="${y(lo)}" x2="${x(hi)}" y2="${y(hi)}" stroke="${ink}" stroke-opacity=".4" stroke-dasharray="4 4"/>`;
+  s += `<text x="${(m.l + W - m.r) / 2}" y="${H - 2}" font-size="12" text-anchor="middle" fill="${mute}">one half of a team's corners</text>`;
+  s += ex.map(p => `<circle cx="${x(p[fa])}" cy="${y(p[fb])}" r="5" fill="${blue}" fill-opacity=".8"><title>${esc(p.team)}</title></circle>`).join("");
+  s += `<text x="${m.l + 8}" y="${m.t + 24}" font-family="Anybody" font-weight="900" font-size="24" fill="${ink}">${r.toFixed(2)}</text>`;
+  el.innerHTML = s + "</svg>";
+};
+const s1 = document.getElementById("s1"), s2 = document.getElementById("s2");
+const d1 = scatter(s1, "crowded_a", "crowded_b", v => `${Math.round(v * 100)}%`, 0.1, 0.8, 0.1, D.reliability.pattern_r);
+const d2 = scatter(s2, "xg_a", "xg_b", v => v.toFixed(0), 0, 10, 2, D.reliability.result_r);
+const ro1 = new ResizeObserver(d1); ro1.observe(s1);
+const ro2 = new ResizeObserver(d2); ro2.observe(s2);
+
+/* team table */
+const rows = D.table, tbody = document.querySelector("#tbl tbody"), q = document.getElementById("q"), lgSel = document.getElementById("lg"), more = document.getElementById("more");
+[...new Set(rows.map(r => r.league))].sort().forEach(l => lgSel.insertAdjacentHTML("beforeend", `<option>${esc(l)}</option>`));
+let key = "per_match", dir = -1, all = false;
+const render = () => {
+  const term = q.value.trim().toLowerCase(), L = lgSel.value;
+  const list = rows.filter(r => (!L || r.league === L) && (!term || r.team.toLowerCase().includes(term)))
+    .sort((a, b) => (typeof a[key] === "string" ? a[key].localeCompare(b[key]) : a[key] - b[key]) * dir);
+  const cut = !all && !term && !L && list.length > 12;
+  more.hidden = !cut; more.textContent = `Show all ${list.length} teams`;
+  tbody.innerHTML = (cut ? list.slice(0, 12) : list).map(r => `<tr><td>${esc(r.team)}</td><td>${esc(r.league)}</td><td>${r.per_match.toFixed(1)}</td><td>${r.against_per_match.toFixed(1)}</td><td>${pct(r.short)}%</td><td>${pct(r.crowded)}%</td><td>${r.goals}</td><td>${r.goals_against}</td></tr>`).join("")
+    || `<tr><td colspan="8" style="text-align:left">No team by that name.</td></tr>`;
+};
+document.querySelectorAll("#tbl th button").forEach(b => b.addEventListener("click", () => {
+  const k = b.dataset.k;
+  dir = key === k ? -dir : (k === "team" || k === "league" ? 1 : -1); key = k;
+  document.querySelectorAll("#tbl th button").forEach(x => x.removeAttribute("aria-sort"));
+  b.setAttribute("aria-sort", dir > 0 ? "ascending" : "descending");
+  render();
+}));
+more.addEventListener("click", () => { all = true; render(); });
+q.addEventListener("input", render); lgSel.addEventListener("change", render);
+render();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1389 @@
+{
+ "matches": 771,
+ "goals": 2367,
+ "set_piece_goals": 599,
+ "corner_goals": 312,
+ "free_kick_goals": 130,
+ "penalty_goals": 157,
+ "corners": 7332,
+ "corners_per_match": 9.509727626459144,
+ "corners_per_goal": 23.5,
+ "xg100": 4.200211158330606,
+ "shot_rate": 0.38570649208947083,
+ "crowded_share": 0.4236224768139662,
+ "six_yard_gk_first": 0.4415376401494928,
+ "six_yard_att_xg100": 18.644291787782805,
+ "six_yard_def_first": 0.8820074746396156,
+ "short_share": 0.09124386252045827,
+ "leagues": [
+  {
+   "league": "Frauen-Bundesliga",
+   "goals": 422,
+   "corners": 59,
+   "free_kicks": 35,
+   "penalties": 27
+  },
+  {
+   "league": "Liga F",
+   "goals": 755,
+   "corners": 86,
+   "free_kicks": 42,
+   "penalties": 39
+  },
+  {
+   "league": "NWSL",
+   "goals": 347,
+   "corners": 50,
+   "free_kicks": 9,
+   "penalties": 35
+  },
+  {
+   "league": "Serie A",
+   "goals": 406,
+   "corners": 45,
+   "free_kicks": 27,
+   "penalties": 38
+  },
+  {
+   "league": "WSL",
+   "goals": 437,
+   "corners": 72,
+   "free_kicks": 17,
+   "penalties": 18
+  }
+ ],
+ "zones": [
+  {
+   "zone": "Far post",
+   "n": 462,
+   "share": 0.0630114566284779,
+   "xg100": 5.5995363071428566,
+   "goals100": 6.0606060606060606,
+   "shot_rate": 0.42424242424242425,
+   "att_first": 0.461038961038961
+  },
+  {
+   "zone": "Far side of the box",
+   "n": 710,
+   "share": 0.09683578832515002,
+   "xg100": 4.254697925070423,
+   "goals100": 4.507042253521127,
+   "shot_rate": 0.49577464788732395,
+   "att_first": 0.5859154929577465
+  },
+  {
+   "zone": "Near post",
+   "n": 1233,
+   "share": 0.1681669394435352,
+   "xg100": 3.327050008945662,
+   "goals100": 2.9197080291970803,
+   "shot_rate": 0.29764801297648014,
+   "att_first": 0.28629359286293593
+  },
+  {
+   "zone": "Near side, edge of six-yard box",
+   "n": 573,
+   "share": 0.07815057283142389,
+   "xg100": 4.716017768499127,
+   "goals100": 3.8394415357766145,
+   "shot_rate": 0.4851657940663176,
+   "att_first": 0.47469458987783597
+  },
+  {
+   "zone": "Outside the box",
+   "n": 420,
+   "share": 0.057283142389525366,
+   "xg100": 2.036428078571429,
+   "goals100": 1.6666666666666667,
+   "shot_rate": 0.22142857142857142,
+   "att_first": 0.8119047619047619
+  },
+  {
+   "zone": "Penalty spot area",
+   "n": 1392,
+   "share": 0.18985270049099837,
+   "xg100": 5.575250740502873,
+   "goals100": 5.316091954022988,
+   "shot_rate": 0.5531609195402298,
+   "att_first": 0.4245689655172414
+  },
+  {
+   "zone": "Short",
+   "n": 669,
+   "share": 0.09124386252045827,
+   "xg100": 3.072256233587444,
+   "goals100": 3.587443946188341,
+   "shot_rate": 0.2944693572496263,
+   "att_first": 0.9895366218236173
+  },
+  {
+   "zone": "Six-yard box, central",
+   "n": 1873,
+   "share": 0.255455537370431,
+   "xg100": 4.117569581286706,
+   "goals100": 4.751735184196476,
+   "shot_rate": 0.30699412706887347,
+   "att_first": 0.1179925253603844
+  }
+ ],
+ "within_zone": {
+  "spot_vs_near": {
+   "teams": 54,
+   "better": 46,
+   "mean_diff": 0.024603366722516725,
+   "rate_a": 0.05726077620903128,
+   "rate_b": 0.03265740948651455,
+   "p_sign": 1.38433549734529e-07,
+   "p_t": 5.839442087769973e-11
+  },
+  "spot_vs_six": {
+   "teams": 60,
+   "better": 42,
+   "mean_diff": 0.015459829314365516,
+   "rate_a": 0.0556733912102967,
+   "rate_b": 0.04021356189593119,
+   "p_sign": 0.002670436282807066,
+   "p_t": 4.062913721007129e-05
+  }
+ },
+ "within_short": {
+  "teams": 31,
+  "better": 25,
+  "mean_diff": 0.013165863014893626,
+  "rate_a": 0.04417294715820804,
+  "rate_b": 0.031007084143314406,
+  "p_sign": 0.0008779102936387062,
+  "p_t": 0.023788083926266086
+ },
+ "xg100_short": 3.072256233587444,
+ "xg100_direct": 4.313463723939667,
+ "reliability": {
+  "teams": 59,
+  "splits": 300,
+  "pattern_r": 0.6640299292165014,
+  "result_r": 0.20939033556592246,
+  "example": [
+   {
+    "team": "AC Milan W",
+    "crowded_a": 0.5,
+    "crowded_b": 0.38235294117647056,
+    "xg_a": 3.901289727380953,
+    "xg_b": 3.9984580490196078
+   },
+   {
+    "team": "AS Roma W",
+    "crowded_a": 0.3076923076923077,
+    "crowded_b": 0.27884615384615385,
+    "xg_a": 4.56406152967033,
+    "xg_b": 4.964511959903846
+   },
+   {
+    "team": "Angel City",
+    "crowded_a": 0.4520547945205479,
+    "crowded_b": 0.42857142857142855,
+    "xg_a": 2.865342909589041,
+    "xg_b": 3.9993929230769227
+   },
+   {
+    "team": "Arsenal WFC",
+    "crowded_a": 0.5585585585585585,
+    "crowded_b": 0.524390243902439,
+    "xg_a": 4.681207354054054,
+    "xg_b": 4.211183074390243
+   },
+   {
+    "team": "Aston Villa W",
+    "crowded_a": 0.22,
+    "crowded_b": 0.30434782608695654,
+    "xg_a": 4.816518104,
+    "xg_b": 5.34225547826087
+   },
+   {
+    "team": "Athletic Club Bilbao",
+    "crowded_a": 0.5230769230769231,
+    "crowded_b": 0.6415094339622641,
+    "xg_a": 3.17728871,
+    "xg_b": 3.6674658773584903
+   },
+   {
+    "team": "Atletico Madrid W",
+    "crowded_a": 0.35555555555555557,
+    "crowded_b": 0.4489795918367347,
+    "xg_a": 3.643904362222222,
+    "xg_b": 4.148341123469388
+   },
+   {
+    "team": "Barcelona WFC",
+    "crowded_a": 0.3046875,
+    "crowded_b": 0.33121019108280253,
+    "xg_a": 3.3194872328125,
+    "xg_b": 4.730451777070063
+   },
+   {
+    "team": "Bayern M\u00fcnchen W",
+    "crowded_a": 0.509090909090909,
+    "crowded_b": 0.4827586206896552,
+    "xg_a": 6.514070749090909,
+    "xg_b": 5.891468079310345
+   },
+   {
+    "team": "Brighton & Hove Albion WFC",
+    "crowded_a": 0.64,
+    "crowded_b": 0.5714285714285714,
+    "xg_a": 4.771634658,
+    "xg_b": 3.6876981952380956
+   },
+   {
+    "team": "Bristol City WFC",
+    "crowded_a": 0.53125,
+    "crowded_b": 0.4642857142857143,
+    "xg_a": 5.6686772634375,
+    "xg_b": 2.5971727571428573
+   },
+   {
+    "team": "CD Sporting de Huelva",
+    "crowded_a": 0.5681818181818182,
+    "crowded_b": 0.4444444444444444,
+    "xg_a": 4.574472162272728,
+    "xg_b": 3.2086457991666673
+   },
+   {
+    "team": "Chelsea FCW",
+    "crowded_a": 0.40789473684210525,
+    "crowded_b": 0.3333333333333333,
+    "xg_a": 6.319457223684211,
+    "xg_b": 4.354936674074074
+   },
+   {
+    "team": "Chicago Red Stars",
+    "crowded_a": 0.29411764705882354,
+    "crowded_b": 0.41304347826086957,
+    "xg_a": 3.9786141372549024,
+    "xg_b": 3.4857320717391302
+   },
+   {
+    "team": "Como W",
+    "crowded_a": 0.39285714285714285,
+    "crowded_b": 0.40476190476190477,
+    "xg_a": 4.499912580357143,
+    "xg_b": 4.176510830952381
+   },
+   {
+    "team": "Costa Adeje Tenerife",
+    "crowded_a": 0.2413793103448276,
+    "crowded_b": 0.328125,
+    "xg_a": 3.3098492236206893,
+    "xg_b": 4.904092325000001
+   },
+   {
+    "team": "Eintracht Frankfurt W",
+    "crowded_a": 0.5074626865671642,
+    "crowded_b": 0.45901639344262296,
+    "xg_a": 4.439263304477612,
+    "xg_b": 2.9366125934426233
+   },
+   {
+    "team": "Everton LFC",
+    "crowded_a": 0.45454545454545453,
+    "crowded_b": 0.3333333333333333,
+    "xg_a": 6.447904178787878,
+    "xg_b": 5.867449382051282
+   },
+   {
+    "team": "FC Internazionale Milano W",
+    "crowded_a": 0.41935483870967744,
+    "crowded_b": 0.3815789473684211,
+    "xg_a": 5.37810314516129,
+    "xg_b": 6.688850443421053
+   },
+   {
+    "team": "FC Levante Badalona",
+    "crowded_a": 0.4444444444444444,
+    "crowded_b": 0.4852941176470588,
+    "xg_a": 2.4114059031746033,
+    "xg_b": 3.532222939705882
+   },
+   {
+    "team": "Fiorentina W",
+    "crowded_a": 0.35185185185185186,
+    "crowded_b": 0.46551724137931033,
+    "xg_a": 3.980125916666667,
+    "xg_b": 4.527106804310345
+   },
+   {
+    "team": "Granada W",
+    "crowded_a": 0.5,
+    "crowded_b": 0.45901639344262296,
+    "xg_a": 3.9095322375862067,
+    "xg_b": 3.7341297721311477
+   },
+   {
+    "team": "Hoffenheim W",
+    "crowded_a": 0.4918032786885246,
+    "crowded_b": 0.3793103448275862,
+    "xg_a": 3.8974207180327873,
+    "xg_b": 5.13219976637931
+   },
+   {
+    "team": "Houston Dash",
+    "crowded_a": 0.5813953488372093,
+    "crowded_b": 0.5555555555555556,
+    "xg_a": 2.8694438697674416,
+    "xg_b": 2.9347593444444446
+   },
+   {
+    "team": "Juventus W",
+    "crowded_a": 0.4157303370786517,
+    "crowded_b": 0.5324675324675324,
+    "xg_a": 5.395885977078652,
+    "xg_b": 3.368882466363636
+   },
+   {
+    "team": "KC Current",
+    "crowded_a": 0.2127659574468085,
+    "crowded_b": 0.16,
+    "xg_a": 2.3297380127659575,
+    "xg_b": 2.615572876
+   },
+   {
+    "team": "K\u00f6ln",
+    "crowded_a": 0.4117647058823529,
+    "crowded_b": 0.41379310344827586,
+    "xg_a": 4.80942407254902,
+    "xg_b": 5.659689315517241
+   },
+   {
+    "team": "Leicester City WFC",
+    "crowded_a": 0.5217391304347826,
+    "crowded_b": 0.6153846153846154,
+    "xg_a": 2.5572322739130438,
+    "xg_b": 4.277262004807692
+   },
+   {
+    "team": "Levante UD Femenino",
+    "crowded_a": 0.5538461538461539,
+    "crowded_b": 0.5066666666666667,
+    "xg_a": 4.503430515384616,
+    "xg_b": 6.8821633879999995
+   },
+   {
+    "team": "Liverpool WFC",
+    "crowded_a": 0.45,
+    "crowded_b": 0.5333333333333333,
+    "xg_a": 6.281200205000001,
+    "xg_b": 4.575196785
+   },
+   {
+    "team": "Madrid CFF",
+    "crowded_a": 0.4430379746835443,
+    "crowded_b": 0.4246575342465753,
+    "xg_a": 4.277949349367089,
+    "xg_b": 2.6022091815068493
+   },
+   {
+    "team": "Manchester City WFC",
+    "crowded_a": 0.28378378378378377,
+    "crowded_b": 0.35135135135135137,
+    "xg_a": 5.4739387297297295,
+    "xg_b": 3.405786208108108
+   },
+   {
+    "team": "Manchester United W",
+    "crowded_a": 0.38461538461538464,
+    "crowded_b": 0.30158730158730157,
+    "xg_a": 7.623604566153847,
+    "xg_b": 7.465081842857142
+   },
+   {
+    "team": "NJ/NY Gotham FC",
+    "crowded_a": 0.43902439024390244,
+    "crowded_b": 0.484375,
+    "xg_a": 3.400725576829268,
+    "xg_b": 3.6865152140625
+   },
+   {
+    "team": "Napoli W",
+    "crowded_a": 0.5272727272727272,
+    "crowded_b": 0.5,
+    "xg_a": 3.181803195090909,
+    "xg_b": 2.939074440909091
+   },
+   {
+    "team": "North Carolina Courage",
+    "crowded_a": 0.1509433962264151,
+    "crowded_b": 0.21739130434782608,
+    "xg_a": 2.274758913207547,
+    "xg_b": 1.6909879499999998
+   },
+   {
+    "team": "Orlando Pride",
+    "crowded_a": 0.559322033898305,
+    "crowded_b": 0.47619047619047616,
+    "xg_a": 3.182745713559322,
+    "xg_b": 4.366007342857143
+   },
+   {
+    "team": "Pomigliano",
+    "crowded_a": 0.475,
+    "crowded_b": 0.4523809523809524,
+    "xg_a": 4.423617195,
+    "xg_b": 1.7907509000000001
+   },
+   {
+    "team": "Portland Thorns",
+    "crowded_a": 0.3548387096774194,
+    "crowded_b": 0.3709677419354839,
+    "xg_a": 3.801608591935484,
+    "xg_b": 4.868915516129032
+   },
+   {
+    "team": "RB Leipzig W",
+    "crowded_a": 0.6363636363636364,
+    "crowded_b": 0.5789473684210527,
+    "xg_a": 3.232164186363636,
+    "xg_b": 2.1603273736842104
+   },
+   {
+    "team": "Racing Louisville FC",
+    "crowded_a": 0.41935483870967744,
+    "crowded_b": 0.3275862068965517,
+    "xg_a": 3.824389572580645,
+    "xg_b": 3.3263978499999998
+   },
+   {
+    "team": "Real Betis Balompi\u00e9",
+    "crowded_a": 0.29545454545454547,
+    "crowded_b": 0.375,
+    "xg_a": 4.165782044772728,
+    "xg_b": 1.6431040875
+   },
+   {
+    "team": "Real Madrid CF W",
+    "crowded_a": 0.29896907216494845,
+    "crowded_b": 0.4069767441860465,
+    "xg_a": 4.464771716185567,
+    "xg_b": 3.7944699248837206
+   },
+   {
+    "team": "Real Sociedad de F\u00fatbol",
+    "crowded_a": 0.14285714285714285,
+    "crowded_b": 0.21052631578947367,
+    "xg_a": 2.224550522222222,
+    "xg_b": 3.885514007017544
+   },
+   {
+    "team": "SC Freiburg",
+    "crowded_a": 0.4473684210526316,
+    "crowded_b": 0.5,
+    "xg_a": 4.347643192105263,
+    "xg_b": 4.513404413461538
+   },
+   {
+    "team": "SD Eibar",
+    "crowded_a": 0.4117647058823529,
+    "crowded_b": 0.375,
+    "xg_a": 3.3624577882352935,
+    "xg_b": 3.769064967708333
+   },
+   {
+    "team": "SGS Essen 19/68",
+    "crowded_a": 0.4117647058823529,
+    "crowded_b": 0.5230769230769231,
+    "xg_a": 4.945553557352941,
+    "xg_b": 4.792830996923077
+   },
+   {
+    "team": "SV Werder Bremen",
+    "crowded_a": 0.5573770491803278,
+    "crowded_b": 0.5454545454545454,
+    "xg_a": 3.9569054672131148,
+    "xg_b": 3.5353436636363638
+   },
+   {
+    "team": "Sampdoria W",
+    "crowded_a": 0.3958333333333333,
+    "crowded_b": 0.425531914893617,
+    "xg_a": 2.533084552083333,
+    "xg_b": 3.6981446804255316
+   },
+   {
+    "team": "San Diego Wave",
+    "crowded_a": 0.38596491228070173,
+    "crowded_b": 0.3584905660377358,
+    "xg_a": 2.7739630842105267,
+    "xg_b": 6.290537567924528
+   },
+   {
+    "team": "Sassuolo W",
+    "crowded_a": 0.4642857142857143,
+    "crowded_b": 0.5217391304347826,
+    "xg_a": 2.1423832410714283,
+    "xg_b": 2.5027599282608692
+   },
+   {
+    "team": "Seattle Reign",
+    "crowded_a": 0.3076923076923077,
+    "crowded_b": 0.375,
+    "xg_a": 4.4296929,
+    "xg_b": 5.6573514525
+   },
+   {
+    "team": "Sevilla FC",
+    "crowded_a": 0.4788732394366197,
+    "crowded_b": 0.3870967741935484,
+    "xg_a": 3.0797785676056337,
+    "xg_b": 8.044201549193549
+   },
+   {
+    "team": "TSV Bayer 04 Leverkusen",
+    "crowded_a": 0.5151515151515151,
+    "crowded_b": 0.6615384615384615,
+    "xg_a": 4.555328338181818,
+    "xg_b": 5.03934196
+   },
+   {
+    "team": "Tottenham Hotspur Women",
+    "crowded_a": 0.44680851063829785,
+    "crowded_b": 0.40350877192982454,
+    "xg_a": 3.780698586170213,
+    "xg_b": 5.796834408771931
+   },
+   {
+    "team": "Valencia CF",
+    "crowded_a": 0.4318181818181818,
+    "crowded_b": 0.3625,
+    "xg_a": 3.9913487531818177,
+    "xg_b": 3.366110335
+   },
+   {
+    "team": "VfL Wolfsburg WFC",
+    "crowded_a": 0.5142857142857142,
+    "crowded_b": 0.4722222222222222,
+    "xg_a": 6.2057490600000005,
+    "xg_b": 3.718536516666667
+   },
+   {
+    "team": "Villarreal",
+    "crowded_a": 0.4146341463414634,
+    "crowded_b": 0.3902439024390244,
+    "xg_a": 5.425962714634147,
+    "xg_b": 2.483439495121951
+   },
+   {
+    "team": "Washington Spirit",
+    "crowded_a": 0.48,
+    "crowded_b": 0.47619047619047616,
+    "xg_a": 3.3708067039999996,
+    "xg_b": 8.173771797619048
+   }
+  ]
+ },
+ "table": [
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "Bayern M\u00fcnchen W",
+   "corners": 113,
+   "short": 0.0619,
+   "crowded": 0.4956,
+   "goals": 7.0,
+   "against": 64,
+   "goals_against": 0.0,
+   "per_match": 5.1364,
+   "against_per_match": 2.9091,
+   "tier": "top"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "Duisburg WFC",
+   "corners": 55,
+   "short": 0.0,
+   "crowded": 0.3818,
+   "goals": 2.0,
+   "against": 138,
+   "goals_against": 11.0,
+   "per_match": 2.5,
+   "against_per_match": 6.2727,
+   "tier": "bottom"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "Eintracht Frankfurt W",
+   "corners": 128,
+   "short": 0.1641,
+   "crowded": 0.4844,
+   "goals": 7.0,
+   "against": 74,
+   "goals_against": 2.0,
+   "per_match": 5.8182,
+   "against_per_match": 3.3636,
+   "tier": "top"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "Hoffenheim W",
+   "corners": 119,
+   "short": 0.1176,
+   "crowded": 0.437,
+   "goals": 6.0,
+   "against": 90,
+   "goals_against": 6.0,
+   "per_match": 5.4091,
+   "against_per_match": 4.0909,
+   "tier": "middle"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "K\u00f6ln",
+   "corners": 109,
+   "short": 0.0367,
+   "crowded": 0.4128,
+   "goals": 3.0,
+   "against": 119,
+   "goals_against": 6.0,
+   "per_match": 4.9545,
+   "against_per_match": 5.4091,
+   "tier": "bottom"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "N\u00fcrnberg W",
+   "corners": 45,
+   "short": 0.1333,
+   "crowded": 0.6,
+   "goals": 0.0,
+   "against": 166,
+   "goals_against": 6.0,
+   "per_match": 2.0455,
+   "against_per_match": 7.5455,
+   "tier": "bottom"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "RB Leipzig W",
+   "corners": 82,
+   "short": 0.0366,
+   "crowded": 0.6098,
+   "goals": 4.0,
+   "against": 123,
+   "goals_against": 5.0,
+   "per_match": 3.7273,
+   "against_per_match": 5.5909,
+   "tier": "middle"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "SC Freiburg",
+   "corners": 90,
+   "short": 0.0667,
+   "crowded": 0.4778,
+   "goals": 3.0,
+   "against": 114,
+   "goals_against": 6.0,
+   "per_match": 4.0909,
+   "against_per_match": 5.1818,
+   "tier": "bottom"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "SGS Essen 19/68",
+   "corners": 133,
+   "short": 0.0301,
+   "crowded": 0.4662,
+   "goals": 8.0,
+   "against": 88,
+   "goals_against": 4.0,
+   "per_match": 6.0455,
+   "against_per_match": 4.0,
+   "tier": "top"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "SV Werder Bremen",
+   "corners": 127,
+   "short": 0.0315,
+   "crowded": 0.5512,
+   "goals": 5.0,
+   "against": 104,
+   "goals_against": 7.0,
+   "per_match": 5.7727,
+   "against_per_match": 4.7273,
+   "tier": "middle"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "TSV Bayer 04 Leverkusen",
+   "corners": 98,
+   "short": 0.0612,
+   "crowded": 0.6122,
+   "goals": 5.0,
+   "against": 102,
+   "goals_against": 6.0,
+   "per_match": 4.4545,
+   "against_per_match": 4.6364,
+   "tier": "middle"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "VfL Wolfsburg WFC",
+   "corners": 142,
+   "short": 0.1127,
+   "crowded": 0.493,
+   "goals": 9.0,
+   "against": 59,
+   "goals_against": 0.0,
+   "per_match": 6.4545,
+   "against_per_match": 2.6818,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Athletic Club Bilbao",
+   "corners": 118,
+   "short": 0.0254,
+   "crowded": 0.5763,
+   "goals": 3.0,
+   "against": 160,
+   "goals_against": 4.0,
+   "per_match": 3.9333,
+   "against_per_match": 5.3333,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Atletico Madrid W",
+   "corners": 188,
+   "short": 0.1117,
+   "crowded": 0.4043,
+   "goals": 9.0,
+   "against": 106,
+   "goals_against": 3.0,
+   "per_match": 6.2667,
+   "against_per_match": 3.5333,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Barcelona WFC",
+   "corners": 285,
+   "short": 0.2667,
+   "crowded": 0.3193,
+   "goals": 15.0,
+   "against": 40,
+   "goals_against": 0.0,
+   "per_match": 9.5,
+   "against_per_match": 1.3333,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "CD Sporting de Huelva",
+   "corners": 80,
+   "short": 0.0375,
+   "crowded": 0.5125,
+   "goals": 3.0,
+   "against": 188,
+   "goals_against": 12.0,
+   "per_match": 2.6667,
+   "against_per_match": 6.2667,
+   "tier": "bottom"
+  },
+  {
+   "league": "Liga F",
+   "team": "Costa Adeje Tenerife",
+   "corners": 122,
+   "short": 0.0164,
+   "crowded": 0.2869,
+   "goals": 5.0,
+   "against": 119,
+   "goals_against": 5.0,
+   "per_match": 4.0667,
+   "against_per_match": 3.9667,
+   "tier": "middle"
+  },
+  {
+   "league": "Liga F",
+   "team": "FC Levante Badalona",
+   "corners": 131,
+   "short": 0.0458,
+   "crowded": 0.4656,
+   "goals": 4.0,
+   "against": 122,
+   "goals_against": 6.0,
+   "per_match": 4.3667,
+   "against_per_match": 4.0667,
+   "tier": "bottom"
+  },
+  {
+   "league": "Liga F",
+   "team": "Granada W",
+   "corners": 119,
+   "short": 0.0756,
+   "crowded": 0.479,
+   "goals": 3.0,
+   "against": 140,
+   "goals_against": 4.0,
+   "per_match": 3.9667,
+   "against_per_match": 4.6667,
+   "tier": "bottom"
+  },
+  {
+   "league": "Liga F",
+   "team": "Levante UD Femenino",
+   "corners": 140,
+   "short": 0.0643,
+   "crowded": 0.5286,
+   "goals": 6.0,
+   "against": 106,
+   "goals_against": 4.0,
+   "per_match": 4.6667,
+   "against_per_match": 3.5333,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Madrid CFF",
+   "corners": 152,
+   "short": 0.0592,
+   "crowded": 0.4342,
+   "goals": 5.0,
+   "against": 155,
+   "goals_against": 12.0,
+   "per_match": 5.0667,
+   "against_per_match": 5.1667,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Real Betis Balompi\u00e9",
+   "corners": 92,
+   "short": 0.0543,
+   "crowded": 0.337,
+   "goals": 3.0,
+   "against": 184,
+   "goals_against": 5.0,
+   "per_match": 3.0667,
+   "against_per_match": 6.1333,
+   "tier": "middle"
+  },
+  {
+   "league": "Liga F",
+   "team": "Real Madrid CF W",
+   "corners": 183,
+   "short": 0.1749,
+   "crowded": 0.3497,
+   "goals": 7.0,
+   "against": 104,
+   "goals_against": 5.0,
+   "per_match": 6.1,
+   "against_per_match": 3.4667,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Real Sociedad de F\u00fatbol",
+   "corners": 120,
+   "short": 0.1583,
+   "crowded": 0.175,
+   "goals": 2.0,
+   "against": 123,
+   "goals_against": 6.0,
+   "per_match": 4.0,
+   "against_per_match": 4.1,
+   "tier": "middle"
+  },
+  {
+   "league": "Liga F",
+   "team": "SD Eibar",
+   "corners": 82,
+   "short": 0.0,
+   "crowded": 0.3902,
+   "goals": 2.0,
+   "against": 169,
+   "goals_against": 7.0,
+   "per_match": 2.7333,
+   "against_per_match": 5.6333,
+   "tier": "middle"
+  },
+  {
+   "league": "Liga F",
+   "team": "Sevilla FC",
+   "corners": 133,
+   "short": 0.0977,
+   "crowded": 0.4361,
+   "goals": 11.0,
+   "against": 120,
+   "goals_against": 5.0,
+   "per_match": 4.4333,
+   "against_per_match": 4.0,
+   "tier": "middle"
+  },
+  {
+   "league": "Liga F",
+   "team": "Valencia CF",
+   "corners": 124,
+   "short": 0.1048,
+   "crowded": 0.3871,
+   "goals": 5.0,
+   "against": 159,
+   "goals_against": 7.0,
+   "per_match": 4.1333,
+   "against_per_match": 5.3,
+   "tier": "bottom"
+  },
+  {
+   "league": "Liga F",
+   "team": "Villarreal",
+   "corners": 82,
+   "short": 0.0854,
+   "crowded": 0.4024,
+   "goals": 3.0,
+   "against": 156,
+   "goals_against": 1.0,
+   "per_match": 2.7333,
+   "against_per_match": 5.2,
+   "tier": "bottom"
+  },
+  {
+   "league": "NWSL",
+   "team": "Angel City",
+   "corners": 164,
+   "short": 0.0793,
+   "crowded": 0.439,
+   "goals": 4.0,
+   "against": 92,
+   "goals_against": 2.0,
+   "per_match": 7.1304,
+   "against_per_match": 4.0,
+   "tier": "middle"
+  },
+  {
+   "league": "NWSL",
+   "team": "Chicago Red Stars",
+   "corners": 97,
+   "short": 0.0515,
+   "crowded": 0.3505,
+   "goals": 6.0,
+   "against": 124,
+   "goals_against": 5.0,
+   "per_match": 4.4091,
+   "against_per_match": 5.6364,
+   "tier": "bottom"
+  },
+  {
+   "league": "NWSL",
+   "team": "Houston Dash",
+   "corners": 97,
+   "short": 0.0515,
+   "crowded": 0.567,
+   "goals": 2.0,
+   "against": 139,
+   "goals_against": 4.0,
+   "per_match": 4.4091,
+   "against_per_match": 6.3182,
+   "tier": "bottom"
+  },
+  {
+   "league": "NWSL",
+   "team": "KC Current",
+   "corners": 97,
+   "short": 0.1031,
+   "crowded": 0.1856,
+   "goals": 1.0,
+   "against": 119,
+   "goals_against": 7.0,
+   "per_match": 4.4091,
+   "against_per_match": 5.4091,
+   "tier": "bottom"
+  },
+  {
+   "league": "NWSL",
+   "team": "NJ/NY Gotham FC",
+   "corners": 146,
+   "short": 0.1301,
+   "crowded": 0.4589,
+   "goals": 2.0,
+   "against": 83,
+   "goals_against": 5.0,
+   "per_match": 5.84,
+   "against_per_match": 3.32,
+   "tier": "middle"
+  },
+  {
+   "league": "NWSL",
+   "team": "North Carolina Courage",
+   "corners": 99,
+   "short": 0.0808,
+   "crowded": 0.1818,
+   "goals": 0.0,
+   "against": 94,
+   "goals_against": 3.0,
+   "per_match": 4.3043,
+   "against_per_match": 4.087,
+   "tier": "top"
+  },
+  {
+   "league": "NWSL",
+   "team": "Orlando Pride",
+   "corners": 122,
+   "short": 0.0164,
+   "crowded": 0.5164,
+   "goals": 4.0,
+   "against": 113,
+   "goals_against": 6.0,
+   "per_match": 5.5455,
+   "against_per_match": 5.1364,
+   "tier": "middle"
+  },
+  {
+   "league": "NWSL",
+   "team": "Portland Thorns",
+   "corners": 124,
+   "short": 0.0242,
+   "crowded": 0.3629,
+   "goals": 6.0,
+   "against": 130,
+   "goals_against": 4.0,
+   "per_match": 5.3913,
+   "against_per_match": 5.6522,
+   "tier": "top"
+  },
+  {
+   "league": "NWSL",
+   "team": "Racing Louisville FC",
+   "corners": 120,
+   "short": 0.125,
+   "crowded": 0.375,
+   "goals": 6.0,
+   "against": 107,
+   "goals_against": 3.0,
+   "per_match": 5.4545,
+   "against_per_match": 4.8636,
+   "tier": "bottom"
+  },
+  {
+   "league": "NWSL",
+   "team": "San Diego Wave",
+   "corners": 110,
+   "short": 0.0455,
+   "crowded": 0.3727,
+   "goals": 7.0,
+   "against": 130,
+   "goals_against": 5.0,
+   "per_match": 4.7826,
+   "against_per_match": 5.6522,
+   "tier": "top"
+  },
+  {
+   "league": "NWSL",
+   "team": "Seattle Reign",
+   "corners": 92,
+   "short": 0.087,
+   "crowded": 0.337,
+   "goals": 6.0,
+   "against": 109,
+   "goals_against": 3.0,
+   "per_match": 3.68,
+   "against_per_match": 4.36,
+   "tier": "top"
+  },
+  {
+   "league": "NWSL",
+   "team": "Washington Spirit",
+   "corners": 92,
+   "short": 0.0326,
+   "crowded": 0.4783,
+   "goals": 6.0,
+   "against": 120,
+   "goals_against": 3.0,
+   "per_match": 4.1818,
+   "against_per_match": 5.4545,
+   "tier": "middle"
+  },
+  {
+   "league": "Serie A",
+   "team": "AC Milan W",
+   "corners": 186,
+   "short": 0.086,
+   "crowded": 0.4355,
+   "goals": 7.0,
+   "against": 131,
+   "goals_against": 4.0,
+   "per_match": 7.1538,
+   "against_per_match": 5.0385,
+   "tier": "middle"
+  },
+  {
+   "league": "Serie A",
+   "team": "AS Roma W",
+   "corners": 195,
+   "short": 0.1949,
+   "crowded": 0.2923,
+   "goals": 8.0,
+   "against": 67,
+   "goals_against": 1.0,
+   "per_match": 7.5,
+   "against_per_match": 2.5769,
+   "tier": "top"
+  },
+  {
+   "league": "Serie A",
+   "team": "Como W",
+   "corners": 98,
+   "short": 0.0204,
+   "crowded": 0.398,
+   "goals": 4.0,
+   "against": 133,
+   "goals_against": 5.0,
+   "per_match": 3.7692,
+   "against_per_match": 5.1154,
+   "tier": "middle"
+  },
+  {
+   "league": "Serie A",
+   "team": "FC Internazionale Milano W",
+   "corners": 138,
+   "short": 0.0725,
+   "crowded": 0.3986,
+   "goals": 8.0,
+   "against": 143,
+   "goals_against": 4.0,
+   "per_match": 5.3077,
+   "against_per_match": 5.5,
+   "tier": "middle"
+  },
+  {
+   "league": "Serie A",
+   "team": "Fiorentina W",
+   "corners": 112,
+   "short": 0.0982,
+   "crowded": 0.4107,
+   "goals": 4.0,
+   "against": 109,
+   "goals_against": 3.0,
+   "per_match": 4.3077,
+   "against_per_match": 4.1923,
+   "tier": "top"
+  },
+  {
+   "league": "Serie A",
+   "team": "Juventus W",
+   "corners": 166,
+   "short": 0.1145,
+   "crowded": 0.4699,
+   "goals": 8.0,
+   "against": 108,
+   "goals_against": 3.0,
+   "per_match": 6.3846,
+   "against_per_match": 4.1538,
+   "tier": "top"
+  },
+  {
+   "league": "Serie A",
+   "team": "Napoli W",
+   "corners": 99,
+   "short": 0.0101,
+   "crowded": 0.5152,
+   "goals": 1.0,
+   "against": 173,
+   "goals_against": 3.0,
+   "per_match": 3.8077,
+   "against_per_match": 6.6538,
+   "tier": "bottom"
+  },
+  {
+   "league": "Serie A",
+   "team": "Pomigliano",
+   "corners": 82,
+   "short": 0.0976,
+   "crowded": 0.4634,
+   "goals": 2.0,
+   "against": 154,
+   "goals_against": 11.0,
+   "per_match": 3.1538,
+   "against_per_match": 5.9231,
+   "tier": "bottom"
+  },
+  {
+   "league": "Serie A",
+   "team": "Sampdoria W",
+   "corners": 95,
+   "short": 0.0947,
+   "crowded": 0.4105,
+   "goals": 1.0,
+   "against": 166,
+   "goals_against": 7.0,
+   "per_match": 3.6538,
+   "against_per_match": 6.3846,
+   "tier": "bottom"
+  },
+  {
+   "league": "Serie A",
+   "team": "Sassuolo W",
+   "corners": 102,
+   "short": 0.0392,
+   "crowded": 0.4902,
+   "goals": 2.0,
+   "against": 89,
+   "goals_against": 4.0,
+   "per_match": 3.9231,
+   "against_per_match": 3.4231,
+   "tier": "middle"
+  },
+  {
+   "league": "WSL",
+   "team": "Arsenal WFC",
+   "corners": 193,
+   "short": 0.1347,
+   "crowded": 0.544,
+   "goals": 10.0,
+   "against": 53,
+   "goals_against": 4.0,
+   "per_match": 8.7727,
+   "against_per_match": 2.4091,
+   "tier": "top"
+  },
+  {
+   "league": "WSL",
+   "team": "Aston Villa W",
+   "corners": 96,
+   "short": 0.1146,
+   "crowded": 0.2604,
+   "goals": 8.0,
+   "against": 126,
+   "goals_against": 7.0,
+   "per_match": 4.3636,
+   "against_per_match": 5.7273,
+   "tier": "middle"
+  },
+  {
+   "league": "WSL",
+   "team": "Brighton & Hove Albion WFC",
+   "corners": 92,
+   "short": 0.0326,
+   "crowded": 0.6087,
+   "goals": 6.0,
+   "against": 124,
+   "goals_against": 9.0,
+   "per_match": 4.1818,
+   "against_per_match": 5.6364,
+   "tier": "bottom"
+  },
+  {
+   "league": "WSL",
+   "team": "Bristol City WFC",
+   "corners": 60,
+   "short": 0.0,
+   "crowded": 0.5,
+   "goals": 3.0,
+   "against": 150,
+   "goals_against": 12.0,
+   "per_match": 2.7273,
+   "against_per_match": 6.8182,
+   "tier": "bottom"
+  },
+  {
+   "league": "WSL",
+   "team": "Chelsea FCW",
+   "corners": 157,
+   "short": 0.1338,
+   "crowded": 0.3694,
+   "goals": 9.0,
+   "against": 63,
+   "goals_against": 5.0,
+   "per_match": 7.1364,
+   "against_per_match": 2.8636,
+   "tier": "top"
+  },
+  {
+   "league": "WSL",
+   "team": "Everton LFC",
+   "corners": 72,
+   "short": 0.0417,
+   "crowded": 0.3889,
+   "goals": 6.0,
+   "against": 129,
+   "goals_against": 3.0,
+   "per_match": 3.2727,
+   "against_per_match": 5.8636,
+   "tier": "middle"
+  },
+  {
+   "league": "WSL",
+   "team": "Leicester City WFC",
+   "corners": 98,
+   "short": 0.0612,
+   "crowded": 0.5714,
+   "goals": 3.0,
+   "against": 135,
+   "goals_against": 4.0,
+   "per_match": 4.4545,
+   "against_per_match": 6.1364,
+   "tier": "bottom"
+  },
+  {
+   "league": "WSL",
+   "team": "Liverpool WFC",
+   "corners": 100,
+   "short": 0.05,
+   "crowded": 0.5,
+   "goals": 7.0,
+   "against": 126,
+   "goals_against": 5.0,
+   "per_match": 4.5455,
+   "against_per_match": 5.7273,
+   "tier": "top"
+  },
+  {
+   "league": "WSL",
+   "team": "Manchester City WFC",
+   "corners": 148,
+   "short": 0.2365,
+   "crowded": 0.3176,
+   "goals": 7.0,
+   "against": 69,
+   "goals_against": 3.0,
+   "per_match": 6.7273,
+   "against_per_match": 3.1364,
+   "tier": "top"
+  },
+  {
+   "league": "WSL",
+   "team": "Manchester United W",
+   "corners": 128,
+   "short": 0.0781,
+   "crowded": 0.3438,
+   "goals": 9.0,
+   "against": 96,
+   "goals_against": 6.0,
+   "per_match": 5.8182,
+   "against_per_match": 4.3636,
+   "tier": "middle"
+  },
+  {
+   "league": "WSL",
+   "team": "Tottenham Hotspur Women",
+   "corners": 104,
+   "short": 0.1154,
+   "crowded": 0.4231,
+   "goals": 3.0,
+   "against": 113,
+   "goals_against": 5.0,
+   "per_match": 4.7273,
+   "against_per_match": 5.1364,
+   "tier": "middle"
+  },
+  {
+   "league": "WSL",
+   "team": "West Ham United LFC",
+   "corners": 59,
+   "short": 0.0847,
+   "crowded": 0.3729,
+   "goals": 1.0,
+   "against": 123,
+   "goals_against": 9.0,
+   "per_match": 2.6818,
+   "against_per_match": 5.5909,
+   "tier": "bottom"
+  }
+ ]
+}

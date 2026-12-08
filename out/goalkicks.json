@@ -1,0 +1,864 @@
+{
+ "matches": 771,
+ "teams": 62,
+ "kicks": 12742,
+ "kicks_per_team_match": 8.263294422827498,
+ "long_share": 0.46491916496625335,
+ "long_threshold_m": 32,
+ "by_type": {
+  "short": {
+   "n": 6818,
+   "reach_teammate": 0.9914931064828395,
+   "final_third": 0.31768847169257847,
+   "shot": 0.0551481372836609,
+   "shot_against_30s": 0.05529480786154298
+  },
+  "long": {
+   "n": 5924,
+   "reach_teammate": 0.4659014179608373,
+   "final_third": 0.24594868332207967,
+   "shot": 0.03764348413234301,
+   "shot_against_30s": 0.0587440918298447
+  }
+ },
+ "long_lost_per_team_match": 2.0518806744487676,
+ "median_long_length_m": 46.7745747768,
+ "within_team": {
+  "final_third": {
+   "teams": 62,
+   "better": 51,
+   "mean_diff": 0.07484664403141547,
+   "rate_a": 0.33019363669948204,
+   "rate_b": 0.2553469926680666,
+   "p_sign": 2.775636864143019e-07,
+   "p_t": 9.733069144317238e-10
+  },
+  "shot": {
+   "teams": 62,
+   "better": 41,
+   "mean_diff": 0.016752458537604296,
+   "rate_a": 0.05874532118660444,
+   "rate_b": 0.041992862649000144,
+   "p_sign": 0.015134080997447081,
+   "p_t": 0.0011389889328084493
+  },
+  "shot_against_30s": {
+   "teams": 62,
+   "better": 28,
+   "mean_diff": -0.004439245537006867,
+   "rate_a": 0.05327694775969341,
+   "rate_b": 0.05771619329670027,
+   "p_sign": 0.52577336017565,
+   "p_t": 0.2782593271341538
+  }
+ },
+ "tiers": {
+  "top": {
+   "long_share": 0.3976132356929753,
+   "teams": 21,
+   "better": 21,
+   "mean_diff": 0.10911128191698224,
+   "rate_a": 0.39460484878463714,
+   "rate_b": 0.2854935668676549,
+   "p_sign": 9.5367431640625e-07,
+   "p_t": 3.747223578142352e-07,
+   "against": {
+    "teams": 21,
+    "better": 9,
+    "mean_diff": -0.005389709142423914,
+    "rate_a": 0.0427951146698662,
+    "rate_b": 0.04818482381229011,
+    "p_sign": 0.6636238098144531,
+    "p_t": 0.38861993818499213
+   }
+  },
+  "middle": {
+   "long_share": 0.4589327146171694,
+   "teams": 21,
+   "better": 15,
+   "mean_diff": 0.07140719611382146,
+   "rate_a": 0.3221273004957125,
+   "rate_b": 0.250720104381891,
+   "p_sign": 0.0783538818359375,
+   "p_t": 0.0019958107396059687,
+   "against": {
+    "teams": 21,
+    "better": 10,
+    "mean_diff": -0.006215789752780943,
+    "rate_a": 0.05354267617995017,
+    "rate_b": 0.05975846593273112,
+    "p_sign": 1.0,
+    "p_t": 0.4879246188925549
+   }
+  },
+  "bottom": {
+   "long_share": 0.5226554267650158,
+   "teams": 20,
+   "better": 15,
+   "mean_diff": 0.042480194565044094,
+   "rate_a": 0.27103151702402734,
+   "rate_b": 0.22855132245898324,
+   "p_sign": 0.04138946533203125,
+   "p_t": 0.016844212459325863,
+   "against": {
+    "teams": 20,
+    "better": 9,
+    "mean_diff": -0.0015758873247561887,
+    "rate_a": 0.06400385766274237,
+    "rate_b": 0.06557974498749858,
+    "p_sign": 0.8238029479980469,
+    "p_t": 0.7966811404159606
+   }
+  }
+ },
+ "press": {
+  "high": {
+   "teams": 49,
+   "better": 35,
+   "mean_diff": 0.03695828626055034,
+   "rate_a": 0.2439570270001833,
+   "rate_b": 0.20699874073963298,
+   "p_sign": 0.003801654409748778,
+   "p_t": 0.0032585978271002206
+  },
+  "low": {
+   "teams": 54,
+   "better": 43,
+   "mean_diff": 0.09400769642363797,
+   "rate_a": 0.38820058970190296,
+   "rate_b": 0.29419289327826514,
+   "p_sign": 1.401305745618586e-05,
+   "p_t": 1.5999580979460247e-06
+  }
+ },
+ "leagues": [
+  {
+   "league": "Frauen-Bundesliga",
+   "long_share": 0.3739248528746039,
+   "kicks": 2209
+  },
+  {
+   "league": "Liga F",
+   "long_share": 0.5391694195375177,
+   "kicks": 4238
+  },
+  {
+   "league": "NWSL",
+   "long_share": 0.538355535140101,
+   "kicks": 2177
+  },
+  {
+   "league": "Serie A",
+   "long_share": 0.3713759779107225,
+   "kicks": 2173
+  },
+  {
+   "league": "WSL",
+   "long_share": 0.4287917737789203,
+   "kicks": 1945
+  }
+ ],
+ "euros": [
+  {
+   "tournament": "Men's Euro 2024",
+   "matches": 51,
+   "long_share": 0.490613266583229,
+   "median_landing_m": 65.19672,
+   "won_first": 0.43112244897959184,
+   "long_kicks": 392
+  },
+  {
+   "tournament": "Women's Euro 2025",
+   "matches": 31,
+   "long_share": 0.5026362038664324,
+   "median_landing_m": 52.48656,
+   "won_first": 0.4160839160839161,
+   "long_kicks": 286
+  }
+ ],
+ "domestic_median_landing_m": 49.65192,
+ "table": [
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "Bayern M\u00fcnchen W",
+   "kicks": 115,
+   "long_share": 0.2174,
+   "long_won": 0.36,
+   "long_f3": 0.2,
+   "short_f3": 0.4,
+   "per_match": 5.2273,
+   "tier": "top"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "Duisburg WFC",
+   "kicks": 241,
+   "long_share": 0.5104,
+   "long_won": 0.4797,
+   "long_f3": 0.1707,
+   "short_f3": 0.1949,
+   "per_match": 10.9545,
+   "tier": "bottom"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "Eintracht Frankfurt W",
+   "kicks": 179,
+   "long_share": 0.3687,
+   "long_won": 0.5455,
+   "long_f3": 0.3333,
+   "short_f3": 0.3982,
+   "per_match": 8.1364,
+   "tier": "top"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "Hoffenheim W",
+   "kicks": 195,
+   "long_share": 0.1641,
+   "long_won": 0.25,
+   "long_f3": 0.1875,
+   "short_f3": 0.3374,
+   "per_match": 8.8636,
+   "tier": "middle"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "K\u00f6ln",
+   "kicks": 200,
+   "long_share": 0.36,
+   "long_won": 0.4028,
+   "long_f3": 0.2222,
+   "short_f3": 0.2578,
+   "per_match": 9.0909,
+   "tier": "bottom"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "N\u00fcrnberg W",
+   "kicks": 263,
+   "long_share": 0.2281,
+   "long_won": 0.2833,
+   "long_f3": 0.2333,
+   "short_f3": 0.1527,
+   "per_match": 11.9545,
+   "tier": "bottom"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "RB Leipzig W",
+   "kicks": 186,
+   "long_share": 0.5484,
+   "long_won": 0.3824,
+   "long_f3": 0.2843,
+   "short_f3": 0.25,
+   "per_match": 8.4545,
+   "tier": "middle"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "SC Freiburg",
+   "kicks": 188,
+   "long_share": 0.3085,
+   "long_won": 0.4655,
+   "long_f3": 0.2414,
+   "short_f3": 0.3385,
+   "per_match": 8.5455,
+   "tier": "bottom"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "SGS Essen 19/68",
+   "kicks": 185,
+   "long_share": 0.627,
+   "long_won": 0.3966,
+   "long_f3": 0.2672,
+   "short_f3": 0.3188,
+   "per_match": 8.4091,
+   "tier": "top"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "SV Werder Bremen",
+   "kicks": 154,
+   "long_share": 0.3571,
+   "long_won": 0.4545,
+   "long_f3": 0.2727,
+   "short_f3": 0.4141,
+   "per_match": 7.0,
+   "tier": "middle"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "TSV Bayer 04 Leverkusen",
+   "kicks": 184,
+   "long_share": 0.5272,
+   "long_won": 0.5773,
+   "long_f3": 0.299,
+   "short_f3": 0.3218,
+   "per_match": 8.3636,
+   "tier": "middle"
+  },
+  {
+   "league": "Frauen-Bundesliga",
+   "team": "VfL Wolfsburg WFC",
+   "kicks": 119,
+   "long_share": 0.1681,
+   "long_won": 0.75,
+   "long_f3": 0.4,
+   "short_f3": 0.4848,
+   "per_match": 5.4091,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Athletic Club Bilbao",
+   "kicks": 275,
+   "long_share": 0.5818,
+   "long_won": 0.4375,
+   "long_f3": 0.2188,
+   "short_f3": 0.2435,
+   "per_match": 9.1667,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Atletico Madrid W",
+   "kicks": 226,
+   "long_share": 0.5575,
+   "long_won": 0.5635,
+   "long_f3": 0.2937,
+   "short_f3": 0.45,
+   "per_match": 7.5333,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Barcelona WFC",
+   "kicks": 88,
+   "long_share": 0.2727,
+   "long_won": 0.6667,
+   "long_f3": 0.6667,
+   "short_f3": 0.7031,
+   "per_match": 2.9333,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "CD Sporting de Huelva",
+   "kicks": 310,
+   "long_share": 0.9032,
+   "long_won": 0.3964,
+   "long_f3": 0.1464,
+   "short_f3": 0.3667,
+   "per_match": 10.3333,
+   "tier": "bottom"
+  },
+  {
+   "league": "Liga F",
+   "team": "Costa Adeje Tenerife",
+   "kicks": 231,
+   "long_share": 0.5974,
+   "long_won": 0.3913,
+   "long_f3": 0.2536,
+   "short_f3": 0.3871,
+   "per_match": 7.7,
+   "tier": "middle"
+  },
+  {
+   "league": "Liga F",
+   "team": "FC Levante Badalona",
+   "kicks": 302,
+   "long_share": 0.4967,
+   "long_won": 0.3733,
+   "long_f3": 0.2267,
+   "short_f3": 0.2303,
+   "per_match": 10.0667,
+   "tier": "bottom"
+  },
+  {
+   "league": "Liga F",
+   "team": "Granada W",
+   "kicks": 291,
+   "long_share": 0.6117,
+   "long_won": 0.5393,
+   "long_f3": 0.3202,
+   "short_f3": 0.4071,
+   "per_match": 9.7,
+   "tier": "bottom"
+  },
+  {
+   "league": "Liga F",
+   "team": "Levante UD Femenino",
+   "kicks": 259,
+   "long_share": 0.3127,
+   "long_won": 0.3951,
+   "long_f3": 0.2469,
+   "short_f3": 0.309,
+   "per_match": 8.6333,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Madrid CFF",
+   "kicks": 291,
+   "long_share": 0.1512,
+   "long_won": 0.6136,
+   "long_f3": 0.1818,
+   "short_f3": 0.2874,
+   "per_match": 9.7,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Real Betis Balompi\u00e9",
+   "kicks": 295,
+   "long_share": 0.5966,
+   "long_won": 0.3352,
+   "long_f3": 0.2159,
+   "short_f3": 0.2017,
+   "per_match": 9.8333,
+   "tier": "middle"
+  },
+  {
+   "league": "Liga F",
+   "team": "Real Madrid CF W",
+   "kicks": 200,
+   "long_share": 0.3,
+   "long_won": 0.5167,
+   "long_f3": 0.3,
+   "short_f3": 0.3929,
+   "per_match": 6.6667,
+   "tier": "top"
+  },
+  {
+   "league": "Liga F",
+   "team": "Real Sociedad de F\u00fatbol",
+   "kicks": 268,
+   "long_share": 0.403,
+   "long_won": 0.4722,
+   "long_f3": 0.3148,
+   "short_f3": 0.2938,
+   "per_match": 8.9333,
+   "tier": "middle"
+  },
+  {
+   "league": "Liga F",
+   "team": "SD Eibar",
+   "kicks": 329,
+   "long_share": 0.766,
+   "long_won": 0.4206,
+   "long_f3": 0.2341,
+   "short_f3": 0.2078,
+   "per_match": 10.9667,
+   "tier": "middle"
+  },
+  {
+   "league": "Liga F",
+   "team": "Sevilla FC",
+   "kicks": 273,
+   "long_share": 0.5531,
+   "long_won": 0.5033,
+   "long_f3": 0.3642,
+   "short_f3": 0.377,
+   "per_match": 9.1,
+   "tier": "middle"
+  },
+  {
+   "league": "Liga F",
+   "team": "Valencia CF",
+   "kicks": 306,
+   "long_share": 0.5327,
+   "long_won": 0.3681,
+   "long_f3": 0.2209,
+   "short_f3": 0.3217,
+   "per_match": 10.2,
+   "tier": "bottom"
+  },
+  {
+   "league": "Liga F",
+   "team": "Villarreal",
+   "kicks": 294,
+   "long_share": 0.6599,
+   "long_won": 0.3918,
+   "long_f3": 0.2216,
+   "short_f3": 0.31,
+   "per_match": 9.8,
+   "tier": "bottom"
+  },
+  {
+   "league": "NWSL",
+   "team": "Angel City",
+   "kicks": 174,
+   "long_share": 0.4885,
+   "long_won": 0.5412,
+   "long_f3": 0.2471,
+   "short_f3": 0.3146,
+   "per_match": 7.5652,
+   "tier": "middle"
+  },
+  {
+   "league": "NWSL",
+   "team": "Chicago Red Stars",
+   "kicks": 209,
+   "long_share": 0.5646,
+   "long_won": 0.5678,
+   "long_f3": 0.2288,
+   "short_f3": 0.2198,
+   "per_match": 9.5,
+   "tier": "bottom"
+  },
+  {
+   "league": "NWSL",
+   "team": "Houston Dash",
+   "kicks": 188,
+   "long_share": 0.6809,
+   "long_won": 0.4219,
+   "long_f3": 0.2812,
+   "short_f3": 0.3167,
+   "per_match": 8.5455,
+   "tier": "bottom"
+  },
+  {
+   "league": "NWSL",
+   "team": "KC Current",
+   "kicks": 178,
+   "long_share": 0.4157,
+   "long_won": 0.5946,
+   "long_f3": 0.1757,
+   "short_f3": 0.2981,
+   "per_match": 8.0909,
+   "tier": "bottom"
+  },
+  {
+   "league": "NWSL",
+   "team": "NJ/NY Gotham FC",
+   "kicks": 164,
+   "long_share": 0.7012,
+   "long_won": 0.487,
+   "long_f3": 0.3217,
+   "short_f3": 0.3878,
+   "per_match": 6.56,
+   "tier": "middle"
+  },
+  {
+   "league": "NWSL",
+   "team": "North Carolina Courage",
+   "kicks": 173,
+   "long_share": 0.4335,
+   "long_won": 0.3733,
+   "long_f3": 0.2133,
+   "short_f3": 0.3061,
+   "per_match": 7.5217,
+   "tier": "top"
+  },
+  {
+   "league": "NWSL",
+   "team": "Orlando Pride",
+   "kicks": 151,
+   "long_share": 0.5762,
+   "long_won": 0.4713,
+   "long_f3": 0.1954,
+   "short_f3": 0.3438,
+   "per_match": 6.8636,
+   "tier": "middle"
+  },
+  {
+   "league": "NWSL",
+   "team": "Portland Thorns",
+   "kicks": 205,
+   "long_share": 0.6195,
+   "long_won": 0.4567,
+   "long_f3": 0.2913,
+   "short_f3": 0.3974,
+   "per_match": 8.913,
+   "tier": "top"
+  },
+  {
+   "league": "NWSL",
+   "team": "Racing Louisville FC",
+   "kicks": 189,
+   "long_share": 0.4233,
+   "long_won": 0.4375,
+   "long_f3": 0.25,
+   "short_f3": 0.3303,
+   "per_match": 8.5909,
+   "tier": "bottom"
+  },
+  {
+   "league": "NWSL",
+   "team": "San Diego Wave",
+   "kicks": 194,
+   "long_share": 0.4433,
+   "long_won": 0.5814,
+   "long_f3": 0.2326,
+   "short_f3": 0.3889,
+   "per_match": 8.4348,
+   "tier": "top"
+  },
+  {
+   "league": "NWSL",
+   "team": "Seattle Reign",
+   "kicks": 174,
+   "long_share": 0.5402,
+   "long_won": 0.5745,
+   "long_f3": 0.2447,
+   "short_f3": 0.3125,
+   "per_match": 6.96,
+   "tier": "top"
+  },
+  {
+   "league": "NWSL",
+   "team": "Washington Spirit",
+   "kicks": 178,
+   "long_share": 0.5787,
+   "long_won": 0.5049,
+   "long_f3": 0.2718,
+   "short_f3": 0.36,
+   "per_match": 8.0909,
+   "tier": "middle"
+  },
+  {
+   "league": "Serie A",
+   "team": "AC Milan W",
+   "kicks": 191,
+   "long_share": 0.2775,
+   "long_won": 0.566,
+   "long_f3": 0.3208,
+   "short_f3": 0.3841,
+   "per_match": 7.3462,
+   "tier": "middle"
+  },
+  {
+   "league": "Serie A",
+   "team": "AS Roma W",
+   "kicks": 152,
+   "long_share": 0.2237,
+   "long_won": 0.5882,
+   "long_f3": 0.3235,
+   "short_f3": 0.4661,
+   "per_match": 5.8462,
+   "tier": "top"
+  },
+  {
+   "league": "Serie A",
+   "team": "Como W",
+   "kicks": 253,
+   "long_share": 0.3478,
+   "long_won": 0.5909,
+   "long_f3": 0.1023,
+   "short_f3": 0.3333,
+   "per_match": 9.7308,
+   "tier": "middle"
+  },
+  {
+   "league": "Serie A",
+   "team": "FC Internazionale Milano W",
+   "kicks": 213,
+   "long_share": 0.1925,
+   "long_won": 0.4634,
+   "long_f3": 0.2195,
+   "short_f3": 0.343,
+   "per_match": 8.1923,
+   "tier": "middle"
+  },
+  {
+   "league": "Serie A",
+   "team": "Fiorentina W",
+   "kicks": 222,
+   "long_share": 0.1396,
+   "long_won": 0.4839,
+   "long_f3": 0.2903,
+   "short_f3": 0.2932,
+   "per_match": 8.5385,
+   "tier": "top"
+  },
+  {
+   "league": "Serie A",
+   "team": "Juventus W",
+   "kicks": 167,
+   "long_share": 0.4551,
+   "long_won": 0.6974,
+   "long_f3": 0.3553,
+   "short_f3": 0.4505,
+   "per_match": 6.4231,
+   "tier": "top"
+  },
+  {
+   "league": "Serie A",
+   "team": "Napoli W",
+   "kicks": 245,
+   "long_share": 0.3959,
+   "long_won": 0.5464,
+   "long_f3": 0.2784,
+   "short_f3": 0.2635,
+   "per_match": 9.4231,
+   "tier": "bottom"
+  },
+  {
+   "league": "Serie A",
+   "team": "Pomigliano",
+   "kicks": 311,
+   "long_share": 0.4695,
+   "long_won": 0.3973,
+   "long_f3": 0.1781,
+   "short_f3": 0.2182,
+   "per_match": 11.9615,
+   "tier": "bottom"
+  },
+  {
+   "league": "Serie A",
+   "team": "Sampdoria W",
+   "kicks": 231,
+   "long_share": 0.8268,
+   "long_won": 0.4136,
+   "long_f3": 0.2461,
+   "short_f3": 0.325,
+   "per_match": 8.8846,
+   "tier": "bottom"
+  },
+  {
+   "league": "Serie A",
+   "team": "Sassuolo W",
+   "kicks": 188,
+   "long_share": 0.266,
+   "long_won": 0.48,
+   "long_f3": 0.26,
+   "short_f3": 0.3478,
+   "per_match": 7.2308,
+   "tier": "middle"
+  },
+  {
+   "league": "WSL",
+   "team": "Arsenal WFC",
+   "kicks": 96,
+   "long_share": 0.3958,
+   "long_won": 0.4474,
+   "long_f3": 0.2632,
+   "short_f3": 0.5345,
+   "per_match": 4.3636,
+   "tier": "top"
+  },
+  {
+   "league": "WSL",
+   "team": "Aston Villa W",
+   "kicks": 193,
+   "long_share": 0.4041,
+   "long_won": 0.3974,
+   "long_f3": 0.1538,
+   "short_f3": 0.287,
+   "per_match": 8.7727,
+   "tier": "middle"
+  },
+  {
+   "league": "WSL",
+   "team": "Brighton & Hove Albion WFC",
+   "kicks": 202,
+   "long_share": 0.505,
+   "long_won": 0.4902,
+   "long_f3": 0.2941,
+   "short_f3": 0.19,
+   "per_match": 9.1818,
+   "tier": "bottom"
+  },
+  {
+   "league": "WSL",
+   "team": "Bristol City WFC",
+   "kicks": 231,
+   "long_share": 0.5541,
+   "long_won": 0.5078,
+   "long_f3": 0.2344,
+   "short_f3": 0.2233,
+   "per_match": 10.5,
+   "tier": "bottom"
+  },
+  {
+   "league": "WSL",
+   "team": "Chelsea FCW",
+   "kicks": 119,
+   "long_share": 0.4034,
+   "long_won": 0.625,
+   "long_f3": 0.3333,
+   "short_f3": 0.5493,
+   "per_match": 5.4091,
+   "tier": "top"
+  },
+  {
+   "league": "WSL",
+   "team": "Everton LFC",
+   "kicks": 188,
+   "long_share": 0.3138,
+   "long_won": 0.4068,
+   "long_f3": 0.2881,
+   "short_f3": 0.1783,
+   "per_match": 8.5455,
+   "tier": "middle"
+  },
+  {
+   "league": "WSL",
+   "team": "Leicester City WFC",
+   "kicks": 163,
+   "long_share": 0.3313,
+   "long_won": 0.5741,
+   "long_f3": 0.2222,
+   "short_f3": 0.2294,
+   "per_match": 7.4091,
+   "tier": "bottom"
+  },
+  {
+   "league": "WSL",
+   "team": "Liverpool WFC",
+   "kicks": 150,
+   "long_share": 0.6333,
+   "long_won": 0.5368,
+   "long_f3": 0.1895,
+   "short_f3": 0.2727,
+   "per_match": 6.8182,
+   "tier": "top"
+  },
+  {
+   "league": "WSL",
+   "team": "Manchester City WFC",
+   "kicks": 98,
+   "long_share": 0.4082,
+   "long_won": 0.375,
+   "long_f3": 0.15,
+   "short_f3": 0.3276,
+   "per_match": 4.4545,
+   "tier": "top"
+  },
+  {
+   "league": "WSL",
+   "team": "Manchester United W",
+   "kicks": 126,
+   "long_share": 0.381,
+   "long_won": 0.375,
+   "long_f3": 0.2083,
+   "short_f3": 0.4615,
+   "per_match": 5.7273,
+   "tier": "middle"
+  },
+  {
+   "league": "WSL",
+   "team": "Tottenham Hotspur Women",
+   "kicks": 176,
+   "long_share": 0.3409,
+   "long_won": 0.5,
+   "long_f3": 0.25,
+   "short_f3": 0.2328,
+   "per_match": 8.0,
+   "tier": "middle"
+  },
+  {
+   "league": "WSL",
+   "team": "West Ham United LFC",
+   "kicks": 203,
+   "long_share": 0.4138,
+   "long_won": 0.619,
+   "long_f3": 0.1786,
+   "short_f3": 0.2269,
+   "per_match": 9.2273,
+   "tier": "bottom"
+  }
+ ]
+}
